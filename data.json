@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T04:30:04.139382+00:00",
+  "updated_at": "2026-12-03T09:03:34.370565+00:00",
   "total_tracked": 14,
   "industries": [
     {
@@ -12,140 +12,140 @@
       "etf_name": "Amplify Cybersecurity ETF",
       "bellwether": "CRWD",
       "metrics": {
-        "pe_ratio": 30.8,
+        "pe_ratio": 31.0,
         "revenue_growth": 28.3,
         "profit_margin": 1.7,
         "total_assets": 3552232192
       },
       "returns": {
-        "1m": 7.5,
-        "3m": 16.7,
-        "6m": 21.2,
-        "1y": 53.4
+        "1m": 7.4,
+        "3m": 15.4,
+        "6m": 25.9,
+        "1y": 52.8
       },
-      "hot_score": 16.7,
+      "hot_score": 15.4,
       "news": [
         {
-          "title": "Why is Nvidia stock up while Jensen Huang gets grilled in DC?",
-          "url": "https://finance.yahoo.com/video/why-is-nvidia-stock-up-while-jensen-huang-gets-grilled-in-dc-171334175.html",
-          "source": "Yahoo Finance Video",
-          "time": "2026-12-01T17:13:34Z"
+          "title": "Cathie Wood’s ARK Invest Sells Fintech Stock That Is Up 21% This Quarter, Trims NVDA, CRWD, PLTR Stakes",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-sells-080113502.html",
+          "source": "Stocktwits",
+          "time": "2026-12-03T08:01:13Z"
         },
         {
-          "title": "What Dario Amodei’s latest AI warning could mean for cybersecurity stocks",
-          "url": "https://finance.yahoo.com/video/what-dario-amodeis-latest-ai-warning-could-mean-for-cybersecurity-stocks-150547338.html",
-          "source": "Yahoo Finance Video",
-          "time": "2026-12-01T15:05:47Z"
+          "title": "Holiday Scams Are Surging—And This $30 Norton Stock Yields 1.7%",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/holiday-scams-surging-30-norton-201305937.html",
+          "source": "Investing.com",
+          "time": "2026-12-02T20:13:05Z"
         },
         {
-          "title": "Stocks to Watch Recap: Anthropic, Nvidia, Okta, Rubrik",
-          "url": "",
-          "source": "The Wall Street Journal",
-          "time": "2026-12-01T21:47:09Z"
+          "title": "Okta Is Up 146% This Year. Can the Rally Keep Going?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/okta-146-rally-keep-going-183336807.html",
+          "source": "24/7 Wall St.",
+          "time": "2026-12-02T18:33:36Z"
         },
         {
-          "title": "Zscaler’s CEO Says “Firewalls Go Away.” Palo Alto Reported Its Biggest Hardware Growth Ever. Who’s Right?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/zscaler-ceo-says-firewalls-away-211026437.html",
+          "title": "Rubrik Drops Nearly 20% in a Month: One Pro Says 40% Gains Coming as Multiple Post-Earnings Readjustments Arrive",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/rubrik-drops-nearly-20-month-174529492.html",
+          "source": "24/7 Wall St.",
+          "time": "2026-12-02T17:45:29Z"
+        },
+        {
+          "title": "CrowdStrike Soars 10% in a Week, Palo Alto Up 12%, as Kurtz Calls AI Agents “the New Apex Predator”",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-soars-10-week-palo-170628080.html",
           "source": "TIKR",
-          "time": "2026-12-01T21:10:26Z"
-        },
-        {
-          "title": "CrowdStrike Buys Zscaler. Is the Combination Worth Owning?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-buys-zscaler-combination-worth-200501316.html",
-          "source": "Motley Fool",
-          "time": "2026-12-01T20:05:01Z"
+          "time": "2026-12-02T17:06:28Z"
         }
       ],
       "top_companies": [
         {
           "ticker": "AVGO",
           "name": "Broadcom Inc.",
-          "market_cap": 1631913115648,
-          "pe": 43.66028,
+          "market_cap": 1624752652288,
+          "pe": 43.468708,
           "revenue_growth": 85.5,
-          "price": 341.86,
-          "change_pct": 5.41474
+          "price": 340.36,
+          "change_pct": -0.438776
         },
         {
           "ticker": "CSCO",
           "name": "Cisco Systems, Inc.",
-          "market_cap": 400868114432,
-          "pe": 26.071795,
+          "market_cap": 399921938432,
+          "pe": 26.010256,
           "revenue_growth": 24.4,
-          "price": 101.68,
-          "change_pct": 3.6176534
+          "price": 101.44,
+          "change_pct": -0.236033
         },
         {
           "ticker": "PANW",
           "name": "Palo Alto Networks, Inc.",
-          "market_cap": 326404964352,
-          "pe": 709.9464,
+          "market_cap": 332160172032,
+          "pe": 709.7894,
           "revenue_growth": 39.2,
-          "price": 397.57,
-          "change_pct": -1.58184
+          "price": 404.58,
+          "change_pct": 1.76321
         },
         {
           "ticker": "CRWD",
           "name": "CrowdStrike Holdings, Inc.",
-          "market_cap": 240098082816,
-          "pe": 1941.4167,
+          "market_cap": 246570221568,
+          "pe": 1993.75,
           "revenue_growth": 28.3,
-          "price": 232.97,
-          "change_pct": -0.96497375
+          "price": 239.25,
+          "change_pct": 2.69563
         },
         {
           "ticker": "NET",
           "name": "Cloudflare, Inc.",
-          "market_cap": 119165427712,
+          "market_cap": 118262284288,
           "pe": null,
           "revenue_growth": 39.2,
-          "price": 332.5,
-          "change_pct": 0.226074
+          "price": 329.98,
+          "change_pct": -0.757891
         },
         {
           "ticker": "FTNT",
           "name": "Fortinet, Inc.",
-          "market_cap": 106900267008,
-          "pe": 47.54902,
+          "market_cap": 108619489280,
+          "pe": 48.313725,
           "revenue_growth": 20.5,
-          "price": 145.5,
-          "change_pct": 0.74782
+          "price": 147.84,
+          "change_pct": 1.60824
         },
         {
           "ticker": "GD",
           "name": "General Dynamics Corporation",
-          "market_cap": 99509878784,
-          "pe": 21.48483,
+          "market_cap": 100382703616,
+          "pe": 21.67328,
           "revenue_growth": 12.9,
-          "price": 368.25,
-          "change_pct": 1.42393
+          "price": 371.48,
+          "change_pct": 0.877125
         },
         {
           "ticker": "FFIV",
           "name": "F5, Inc.",
-          "market_cap": 18976229376,
-          "pe": 26.620607,
+          "market_cap": 18886838272,
+          "pe": 26.495207,
           "revenue_growth": 13.3,
-          "price": 333.29,
-          "change_pct": 1.41492
+          "price": 331.72,
+          "change_pct": -0.471063
         },
         {
           "ticker": "FSLY",
           "name": "Fastly, Inc.",
-          "market_cap": 2875808000,
+          "market_cap": 2850016000,
           "pe": null,
           "revenue_growth": 20.2,
-          "price": 17.84,
-          "change_pct": 0.677206
+          "price": 17.68,
+          "change_pct": -0.89686
         },
         {
           "ticker": "ATEN",
           "name": "A10 Networks, Inc.",
-          "market_cap": 2454075392,
-          "pe": 52.400005,
+          "market_cap": 2472088320,
+          "pe": 53.60938,
           "revenue_growth": 22.6,
-          "price": 34.06,
-          "change_pct": 2.12894
+          "price": 34.31,
+          "change_pct": 0.733999
         }
       ]
     },
@@ -165,89 +165,89 @@
         "total_assets": 240414992
       },
       "returns": {
-        "1m": 7.1,
-        "3m": 7.4,
-        "6m": 12.6,
-        "1y": -4.9
+        "1m": 6.5,
+        "3m": 6.6,
+        "6m": 15.0,
+        "1y": -4.6
       },
-      "hot_score": 7.4,
+      "hot_score": 6.6,
       "news": [
         {
-          "title": "Microsoft CEO Satya Nadella honors Warren Buffett",
-          "url": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-honors-warren-buffett-004356832.html",
+          "title": "Jensen Huang returns to offense ahead of his Senate testimony",
+          "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html",
+          "source": "Yahoo Finance Video",
+          "time": "2026-12-02T22:16:27Z"
+        },
+        {
+          "title": "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal",
+          "url": "https://finance.yahoo.com/markets/article/snowflake-stock-soars-on-solid-q3-revenue-expanded-microsoft-deal-220011428.html",
           "source": "Yahoo Finance",
-          "time": "2026-12-02T00:43:56Z"
+          "time": "2026-12-02T22:00:11Z"
         },
         {
-          "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
-          "url": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html",
-          "source": "Yahoo Finance Video",
-          "time": "2026-12-01T22:22:50Z"
+          "title": "Tech Majors Commit To New Encryption Standard After Govt Push — Musk Calls It ‘Very Important’, Cloudflare CEO Says ‘Do Not Ignore’",
+          "url": "https://finance.yahoo.com/technology/ai/articles/tech-majors-commit-encryption-standard-083216516.html",
+          "source": "Stocktwits",
+          "time": "2026-12-03T08:32:16Z"
         },
         {
-          "title": "Is Jensen Huang Nvidia's biggest risk?",
-          "url": "https://finance.yahoo.com/video/is-jensen-huang-nvidias-biggest-risk-214435983.html",
-          "source": "Yahoo Finance Video",
-          "time": "2026-12-01T21:44:35Z"
+          "title": "Beyond Nvidia: Where the AI Boom Goes Next",
+          "url": "https://finance.yahoo.com/video/beyond-nvidia-where-ai-boom-071113427.html",
+          "source": "Bloomberg",
+          "time": "2026-12-03T07:11:13Z"
         },
         {
-          "title": "Jensen Huang faces Congress. Should you still bet on Nvidia?",
-          "url": "https://finance.yahoo.com/video/jensen-huang-faces-congress-should-you-still-bet-on-nvidia-170611407.html",
-          "source": "Yahoo Finance Video",
-          "time": "2026-12-01T17:06:11Z"
-        },
-        {
-          "title": "Buffett Pledged to Donate Nearly All of His Fortune",
-          "url": "",
-          "source": "The Wall Street Journal",
-          "time": "2026-12-02T02:54:40Z"
+          "title": "BB Stock Eyes Best Year Since 2003: Traders See A BlackBerry Payday In Trump’s Push To Guard US Secrets",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bb-stock-eyes-best-since-065423306.html",
+          "source": "Stocktwits",
+          "time": "2026-12-03T06:54:23Z"
         }
       ],
       "top_companies": [
         {
           "ticker": "7974.T",
           "name": "NINTENDO CO LTD",
-          "market_cap": 9991194935296,
-          "pe": 23.199657,
+          "market_cap": 9850538950656,
+          "pe": 22.19336,
           "revenue_growth": -15.0,
-          "price": 8666.0,
-          "change_pct": -0.6078679
+          "price": 8544.0,
+          "change_pct": -1.3850415
         },
         {
           "ticker": "0700.HK",
           "name": "TENCENT",
-          "market_cap": 3079575699456,
-          "pe": 11.664393,
+          "market_cap": 3077774770176,
+          "pe": 11.657572,
           "revenue_growth": 7.5,
-          "price": 342.0,
-          "change_pct": -2.2857144
+          "price": 341.8,
+          "change_pct": -0.9275397
         },
         {
           "ticker": "9697.T",
           "name": "CAPCOM CO LTD",
-          "market_cap": 1811000721408,
-          "pe": 25.821653,
+          "market_cap": 1818530938880,
+          "pe": 26.078348,
           "revenue_growth": 41.6,
-          "price": 4329.0,
-          "change_pct": -0.43678162
+          "price": 4347.0,
+          "change_pct": -0.32102728
         },
         {
           "ticker": "3293.TWO",
           "name": "INTERNATIONAL GAMES SYSTEM CO",
-          "market_cap": 227413868544,
-          "pe": 17.779247,
+          "market_cap": 229950078976,
+          "pe": 18.153503,
           "revenue_growth": 25.3,
-          "price": 807.0,
-          "change_pct": -1.3431014
+          "price": 816.0,
+          "change_pct": -0.122399025
         },
         {
           "ticker": "NTES",
           "name": "NetEase, Inc.",
-          "market_cap": 67462926336,
-          "pe": 14.553868,
+          "market_cap": 67243261952,
+          "pe": 14.466942,
           "revenue_growth": -1.8,
-          "price": 105.37,
-          "change_pct": -0.227249
+          "price": 105.03,
+          "change_pct": -0.322676
         },
         {
           "ticker": "EA",
@@ -261,38 +261,38 @@
         {
           "ticker": "TTWO",
           "name": "Take-Two Interactive Software, ",
-          "market_cap": 45077262336,
+          "market_cap": 44985528320,
           "pe": null,
           "revenue_growth": -15.6,
-          "price": 240.78,
-          "change_pct": 1.33412
+          "price": 240.29,
+          "change_pct": -0.203508
         },
         {
           "ticker": "RBLX",
           "name": "Roblox Corporation",
-          "market_cap": 41532846080,
+          "market_cap": 41489903616,
           "pe": null,
           "revenue_growth": 15.6,
-          "price": 58.03,
-          "change_pct": 2.36373
+          "price": 57.97,
+          "change_pct": -0.103391
         },
         {
           "ticker": "ALL.AX",
           "name": "ARISTOCRAT FPO [ALL]",
-          "market_cap": 39690317824,
-          "pe": 29.779999,
+          "market_cap": 39711051776,
+          "pe": 29.928572,
           "revenue_growth": -6.1,
-          "price": 67.005,
-          "change_pct": 1.4458655
+          "price": 67.04,
+          "change_pct": -0.2677779
         },
         {
           "ticker": "U",
           "name": "Unity Software Inc.",
-          "market_cap": 23793657856,
+          "market_cap": 23549552640,
           "pe": null,
           "revenue_growth": 32.2,
-          "price": 53.61,
-          "change_pct": 4.4622
+          "price": 53.06,
+          "change_pct": -1.02593
         }
       ]
     },
@@ -312,116 +312,116 @@
         "total_assets": 208605040
       },
       "returns": {
-        "1m": 3.9,
-        "3m": 2.4,
-        "6m": 6.3,
-        "1y": 6.2
+        "1m": 2.3,
+        "3m": 0.4,
+        "6m": 7.7,
+        "1y": 5.4
       },
-      "hot_score": 2.4,
+      "hot_score": 0.4,
       "news": [
         {
-          "title": "Meta beats OpenAI to market with $299 Muse Charm AI gadget",
-          "url": "https://finance.yahoo.com/technology/article/meta-beats-openai-to-market-with-299-muse-charm-ai-gadget-194649178.html",
-          "source": "Yahoo Finance",
-          "time": "2026-12-01T19:46:49Z"
+          "title": "Berkshire could drop 99% and still beat the S&P: Buffett's lesson",
+          "url": "https://finance.yahoo.com/video/berkshire-could-drop-99-and-still-beat-the-sp-buffetts-lesson-192922885.html",
+          "source": "Yahoo Finance Video",
+          "time": "2026-12-02T19:29:22Z"
         },
         {
-          "title": "Qualcomm Holds 2027 Forecast as Data Center Demand Outpaces Supply",
-          "url": "https://finance.yahoo.com/technology/articles/qualcomm-holds-2027-forecast-data-021205581.html",
-          "source": "MarketBeat",
-          "time": "2026-12-02T02:12:05Z"
+          "title": "Only Two \"Magnificent Seven\" Stocks Are Beating the S&P 500 This Year. Are the Losers Smart Buys Now?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/only-two-magnificent-seven-stocks-032002666.html",
+          "source": "Motley Fool",
+          "time": "2026-12-03T03:20:02Z"
         },
         {
-          "title": "J.P. Morgan’s AI Playbook for 2027: 5 Stocks to Watch and Why",
-          "url": "https://finance.yahoo.com/technology/ai/articles/j-p-morgan-ai-playbook-002237763.html",
-          "source": "Insider Monkey",
-          "time": "2026-12-02T00:22:37Z"
-        },
-        {
-          "title": "5 Best Quality Stocks to Buy and Hold for the Next 10 Years",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-quality-stocks-buy-000820494.html",
-          "source": "Insider Monkey",
-          "time": "2026-12-02T00:08:20Z"
+          "title": "She Brought Meta and Trump Together—Just in Time for the Democratic Onslaught",
+          "url": "",
+          "source": "The Wall Street Journal",
+          "time": "2026-12-03T02:00:00Z"
         },
         {
           "title": "MongoDB Delivers a Beat and Raise—and the Stock Gets Punished Anyway",
           "url": "",
           "source": "Barrons.com",
-          "time": "2026-12-01T23:52:00Z"
+          "time": "2026-12-02T22:55:00Z"
+        },
+        {
+          "title": "This Chart Highlights the Biggest Debate About Hyperscalers Right Now",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/chart-highlights-biggest-debate-hyperscalers-222902846.html",
+          "source": "Motley Fool",
+          "time": "2026-12-02T22:29:02Z"
         }
       ],
       "top_companies": [
         {
           "ticker": "AAPL",
           "name": "Apple Inc.",
-          "market_cap": 5103557279744,
-          "pe": 39.10802,
+          "market_cap": 5100069715968,
+          "pe": 39.081295,
           "revenue_growth": 11.7,
-          "price": 351.19,
-          "change_pct": -0.793785
+          "price": 350.95,
+          "change_pct": -0.0683363
         },
         {
           "ticker": "NVDA",
           "name": "NVIDIA Corporation",
-          "market_cap": 3783110426624,
-          "pe": 16.388075,
+          "market_cap": 3663582724096,
+          "pe": 16.296455,
           "revenue_growth": 103.2,
-          "price": 156.67,
-          "change_pct": 2.70075
+          "price": 151.72,
+          "change_pct": -3.00473
         },
         {
           "ticker": "GOOGL",
           "name": "Alphabet Inc.",
-          "market_cap": 3687892647936,
-          "pe": 15.558869,
+          "market_cap": 3585299185664,
+          "pe": 15.126037,
           "revenue_growth": 24.7,
-          "price": 299.975,
-          "change_pct": 1.63132
+          "price": 291.63,
+          "change_pct": -2.7819
         },
         {
           "ticker": "MSFT",
           "name": "Microsoft Corporation",
-          "market_cap": 3530858430464,
-          "pe": 24.815239,
+          "market_cap": 3538878726144,
+          "pe": 24.871609,
           "revenue_growth": 18.8,
-          "price": 475.46,
-          "change_pct": -2.40969
+          "price": 476.54,
+          "change_pct": 0.227152
         },
         {
           "ticker": "META",
           "name": "Meta Platforms, Inc.",
-          "market_cap": 1656367480832,
-          "pe": 22.107471,
+          "market_cap": 1652098596864,
+          "pe": 22.050495,
           "revenue_growth": 26.1,
-          "price": 647.97,
-          "change_pct": 2.28898
+          "price": 646.3,
+          "change_pct": -0.257725
         },
         {
           "ticker": "QCOM",
           "name": "QUALCOMM Incorporated",
-          "market_cap": 182616899584,
-          "pe": 12.793853,
+          "market_cap": 178261999616,
+          "pe": 13.446328,
           "revenue_growth": -8.4,
-          "price": 170.67,
-          "change_pct": -0.0351418
+          "price": 166.6,
+          "change_pct": -2.38471
         },
         {
           "ticker": "RBLX",
           "name": "Roblox Corporation",
-          "market_cap": 41532846080,
+          "market_cap": 41489903616,
           "pe": null,
           "revenue_growth": 15.6,
-          "price": 58.03,
-          "change_pct": 2.36373
+          "price": 57.97,
+          "change_pct": -0.103391
         },
         {
           "ticker": "U",
           "name": "Unity Software Inc.",
-          "market_cap": 23793657856,
+          "market_cap": 23549552640,
           "pe": null,
           "revenue_growth": 32.2,
-          "price": 53.61,
-          "change_pct": 4.4622
+          "price": 53.06,
+          "change_pct": -1.02593
         },
         {
           "ticker": "ETHQ/U.TO",
@@ -438,8 +438,8 @@
           "market_cap": 0,
           "pe": null,
           "revenue_growth": null,
-          "price": 8.61,
-          "change_pct": 3.9855063
+          "price": 8.47,
+          "change_pct": -1.6260093
         }
       ]
     },
@@ -467,126 +467,126 @@
       "hot_score": 0,
       "news": [
         {
+          "title": "Qualcomm vs. Taiwan Semiconductor Manufacturing: Which Chip Stock Is a Better Buy for 2027?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-vs-taiwan-semiconductor-manufacturing-205002426.html",
+          "source": "Motley Fool",
+          "time": "2026-12-02T20:50:02Z"
+        },
+        {
+          "title": "What Would It Take For Qualcomm Stock To Move Higher?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-stock-move-higher-155650336.html",
+          "source": "Trefis",
+          "time": "2026-12-02T15:56:50Z"
+        },
+        {
+          "title": "Arm’s Server Market Share Could Top 60%. Here’s What That Means for Investors",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-server-market-share-could-150427242.html",
+          "source": "24/7 Wall St.",
+          "time": "2026-12-02T15:04:27Z"
+        },
+        {
+          "title": "14 Big Funds Bought Stryker Last Quarter, While 8 Sold. Who’s Right?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/14-big-funds-bought-stryker-100431335.html",
+          "source": "TIKR",
+          "time": "2026-12-02T10:04:31Z"
+        },
+        {
           "title": "Qualcomm Holds 2027 Forecast as Data Center Demand Outpaces Supply",
           "url": "https://finance.yahoo.com/technology/articles/qualcomm-holds-2027-forecast-data-021205581.html",
           "source": "MarketBeat",
           "time": "2026-12-02T02:12:05Z"
-        },
-        {
-          "title": "What Is Driving Micron Stock?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/driving-micron-stock-191109740.html",
-          "source": "Trefis",
-          "time": "2026-12-01T19:11:09Z"
-        },
-        {
-          "title": "Sonatus partners with Qualcomm on in-vehicle AI for Snapdragon",
-          "url": "https://finance.yahoo.com/news/sonatus-partners-qualcomm-vehicle-ai-183417201.html",
-          "source": "Just Auto",
-          "time": "2026-12-01T18:34:17Z"
-        },
-        {
-          "title": "Is Qualcomm Stock A Buy Today, Or Just Cheap-Looking?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-stock-buy-today-just-171816516.html",
-          "source": "Trefis",
-          "time": "2026-12-01T17:18:16Z"
-        },
-        {
-          "title": "4 Debt-Free Tech Stocks Paying Reliable Passive Income Right Now",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/4-debt-free-tech-stocks-162713073.html",
-          "source": "24/7 Wall St.",
-          "time": "2026-12-01T16:27:13Z"
         }
       ],
       "top_companies": [
         {
           "ticker": "AAPL",
           "name": "Apple Inc.",
-          "market_cap": 5103557279744,
-          "pe": 39.10802,
+          "market_cap": 5100069715968,
+          "pe": 39.081295,
           "revenue_growth": 11.7,
-          "price": 351.19,
-          "change_pct": -0.793785
+          "price": 350.95,
+          "change_pct": -0.0683363
         },
         {
           "ticker": "NVDA",
           "name": "NVIDIA Corporation",
-          "market_cap": 3783110426624,
-          "pe": 16.388075,
+          "market_cap": 3663582724096,
+          "pe": 16.296455,
           "revenue_growth": 103.2,
-          "price": 156.67,
-          "change_pct": 2.70075
+          "price": 151.72,
+          "change_pct": -3.00473
         },
         {
           "ticker": "AVGO",
           "name": "Broadcom Inc.",
-          "market_cap": 1631913115648,
-          "pe": 43.66028,
+          "market_cap": 1624752652288,
+          "pe": 43.468708,
           "revenue_growth": 85.5,
-          "price": 341.86,
-          "change_pct": 5.41474
+          "price": 340.36,
+          "change_pct": -0.438776
         },
         {
           "ticker": "AMD",
           "name": "Advanced Micro Devices, Inc.",
-          "market_cap": 767453954048,
-          "pe": 99.0812,
+          "market_cap": 757606252544,
+          "pe": 97.80983,
           "revenue_growth": 44.7,
-          "price": 463.7,
-          "change_pct": 8.39684
+          "price": 457.75,
+          "change_pct": -1.28316
         },
         {
           "ticker": "CSCO",
           "name": "Cisco Systems, Inc.",
-          "market_cap": 400868114432,
-          "pe": 26.071795,
+          "market_cap": 399921938432,
+          "pe": 26.010256,
           "revenue_growth": 24.4,
-          "price": 101.68,
-          "change_pct": 3.6176534
+          "price": 101.44,
+          "change_pct": -0.236033
         },
         {
           "ticker": "ORCL",
           "name": "Oracle Corporation",
-          "market_cap": 340547272704,
-          "pe": 17.31062,
+          "market_cap": 334187134976,
+          "pe": 16.800941,
           "revenue_growth": 29.6,
-          "price": 109.23,
-          "change_pct": -1.09562
+          "price": 107.19,
+          "change_pct": -1.86762
         },
         {
           "ticker": "INTC",
           "name": "Intel Corporation",
-          "market_cap": 332400099328,
+          "market_cap": 321557495808,
           "pe": null,
           "revenue_growth": 20.9,
-          "price": 62.54,
-          "change_pct": 5.64189
+          "price": 60.5,
+          "change_pct": -3.26191
         },
         {
           "ticker": "ANET",
           "name": "Arista Networks, Inc.",
-          "market_cap": 247260479488,
-          "pe": 49.29723,
+          "market_cap": 251265466368,
+          "pe": 50.09572,
           "revenue_growth": 58.5,
-          "price": 195.71,
-          "change_pct": 7.45621
+          "price": 198.88,
+          "change_pct": 1.61974
         },
         {
           "ticker": "QCOM",
           "name": "QUALCOMM Incorporated",
-          "market_cap": 182616899584,
-          "pe": 12.793853,
+          "market_cap": 178261999616,
+          "pe": 13.446328,
           "revenue_growth": -8.4,
-          "price": 170.67,
-          "change_pct": -0.0351418
+          "price": 166.6,
+          "change_pct": -2.38471
         },
         {
           "ticker": "ADI",
           "name": "Analog Devices, Inc.",
-          "market_cap": 178199314432,
-          "pe": 34.375233,
+          "market_cap": 169791078400,
+          "pe": 34.453476,
           "revenue_growth": 42.2,
-          "price": 369.19,
-          "change_pct": 5.22131
+          "price": 351.77,
+          "change_pct": -4.71844
         }
       ]
     },
@@ -606,125 +606,125 @@
         "total_assets": 10918484992
       },
       "returns": {
-        "1m": 5.5,
-        "3m": -3.0,
-        "6m": 25.6,
-        "1y": 36.0
+        "1m": 6.0,
+        "3m": -0.1,
+        "6m": 26.7,
+        "1y": 35.4
       },
-      "hot_score": -3.0,
+      "hot_score": -0.1,
       "news": [
         {
-          "title": "Eli Lilly (LLY) Funds New Treatments as Drug Demand Expands",
-          "url": "https://finance.yahoo.com/healthcare/articles/eli-lilly-lly-funds-treatments-035652557.html",
-          "source": "Insider Monkey",
-          "time": "2026-12-02T03:56:52Z"
-        },
-        {
-          "title": "Eli Lilly: 3 Key Takeaways for Long-Term Investors",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-3-key-takeaways-010832747.html",
+          "title": "Redwire vs. Rocket Lab: Which Space Infrastructure Is a Better Buy for 2027?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/redwire-vs-rocket-lab-space-225002050.html",
           "source": "Motley Fool",
-          "time": "2026-12-02T01:08:32Z"
+          "time": "2026-12-02T22:50:02Z"
         },
         {
-          "title": "AbbVie Stock Hits a New All-Time High. Here's Why It's Not Too Late to Buy",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/abbvie-stock-hits-time-high-213602660.html",
-          "source": "Motley Fool",
-          "time": "2026-12-01T21:36:02Z"
+          "title": "Sector Update: Healthcare Stocks Gain Late Afternoon",
+          "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-gain-afternoon-205150887.html",
+          "source": "MT Newswires",
+          "time": "2026-12-02T20:51:50Z"
         },
         {
-          "title": "Pfizer Is Running 10 Phase 3 Obesity Trials This Year. Here's What a Monthly GLP-1 Could Do for the Stock",
-          "url": "https://finance.yahoo.com/healthcare/articles/pfizer-running-10-phase-3-203501026.html",
-          "source": "Motley Fool",
-          "time": "2026-12-01T20:35:01Z"
+          "title": "AI Means Big Pharma’s Assets “Will Be Obsolete,” Leopold Aschenbrenner Predicts. Eli Lilly’s Numbers Beg to Differ",
+          "url": "https://finance.yahoo.com/healthcare/articles/ai-means-big-pharma-assets-202951955.html",
+          "source": "TIKR",
+          "time": "2026-12-02T20:29:51Z"
         },
         {
-          "title": "Eli Lilly Makes Bold $1 Billion AI Drug Bet With Key Biotech Partner",
-          "url": "https://finance.yahoo.com/healthcare/articles/eli-lilly-makes-bold-1-193133231.html",
+          "title": "Sector Update: Healthcare Stocks Gain Wednesday Afternoon",
+          "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-gain-wednesday-184323695.html",
+          "source": "MT Newswires",
+          "time": "2026-12-02T18:43:23Z"
+        },
+        {
+          "title": "Eli Lilly Stocks Rise 2.34% as UBS Lifts Target to $1,720",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-stocks-rise-2-175144925.html",
           "source": "GuruFocus.com",
-          "time": "2026-12-01T19:31:33Z"
+          "time": "2026-12-02T17:51:44Z"
         }
       ],
       "top_companies": [
         {
           "ticker": "RVMD",
           "name": "Revolution Medicines, Inc.",
-          "market_cap": 38564921344,
+          "market_cap": 39918911488,
           "pe": null,
           "revenue_growth": null,
-          "price": 178.3,
-          "change_pct": -0.602075
+          "price": 184.56,
+          "change_pct": 3.51093
         },
         {
           "ticker": "SMMT",
           "name": "Summit Therapeutics Inc.",
-          "market_cap": 18778456064,
+          "market_cap": 22145462272,
           "pe": null,
           "revenue_growth": null,
-          "price": 23.48,
-          "change_pct": 15.0416
+          "price": 27.69,
+          "change_pct": 17.9302
         },
         {
           "ticker": "TGTX",
           "name": "TG Therapeutics, Inc.",
-          "market_cap": 10347579392,
-          "pe": 102.1791,
+          "market_cap": 10640806912,
+          "pe": 105.07462,
           "revenue_growth": 60.7,
-          "price": 68.46,
-          "change_pct": -0.624184
+          "price": 70.4,
+          "change_pct": 2.83378
         },
         {
           "ticker": "MDGL",
           "name": "Madrigal Pharmaceuticals, Inc.",
-          "market_cap": 9877209088,
+          "market_cap": 10373856256,
           "pe": null,
           "revenue_growth": 50.1,
-          "price": 425.2,
-          "change_pct": -1.99603
+          "price": 446.58,
+          "change_pct": 5.02822
         },
         {
           "ticker": "ALKS",
           "name": "Alkermes plc",
-          "market_cap": 8533250560,
+          "market_cap": 8726501376,
           "pe": null,
           "revenue_growth": 21.8,
-          "price": 50.78,
-          "change_pct": -1.03294
+          "price": 51.93,
+          "change_pct": 2.26467
         },
         {
           "ticker": "TWST",
           "name": "Twist Bioscience Corporation",
-          "market_cap": 7844639744,
+          "market_cap": 8055311872,
           "pe": null,
           "revenue_growth": 27.9,
-          "price": 115.06,
-          "change_pct": -1.27843
+          "price": 118.15,
+          "change_pct": 2.68556
         },
         {
           "ticker": "ARWR",
           "name": "Arrowhead Pharmaceuticals, Inc.",
-          "market_cap": 7628217344,
+          "market_cap": 7725761536,
           "pe": null,
           "revenue_growth": -85.3,
-          "price": 53.96,
-          "change_pct": 5.78318
+          "price": 54.65,
+          "change_pct": 1.27873
         },
         {
           "ticker": "TVTX",
           "name": "Travere Therapeutics, Inc.",
-          "market_cap": 5173977088,
+          "market_cap": 5424516096,
           "pe": null,
           "revenue_growth": 36.2,
-          "price": 53.9,
-          "change_pct": -3.76718
+          "price": 56.51,
+          "change_pct": 4.84229
         },
         {
           "ticker": "BEAM",
           "name": "Beam Therapeutics Inc.",
-          "market_cap": 2709516032,
+          "market_cap": 2875109120,
           "pe": null,
           "revenue_growth": -96.8,
-          "price": 26.18,
-          "change_pct": 2.30559
+          "price": 27.78,
+          "change_pct": 6.11154
         },
         {
           "ticker": "APLS",
@@ -747,140 +747,140 @@
       "etf_name": "iShares U.S. Aerospace & Defens",
       "bellwether": "LMT",
       "metrics": {
-        "pe_ratio": 31.9,
+        "pe_ratio": 32.1,
         "revenue_growth": 11.3,
         "profit_margin": 8.2,
         "total_assets": 12223391744
       },
       "returns": {
-        "1m": 0.8,
-        "3m": -3.0,
-        "6m": -5.1,
-        "1y": 7.8
+        "1m": 0.9,
+        "3m": -3.4,
+        "6m": -2.8,
+        "1y": 8.5
       },
-      "hot_score": -3.0,
+      "hot_score": -3.4,
       "news": [
         {
-          "title": "Lockheed Martin Has Gained 37% While Northrop Grumman Has Barely Moved. Here’s How Their Dividends Compare",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-gained-37-while-204700362.html",
-          "source": "24/7 Wall St.",
-          "time": "2026-12-01T20:47:00Z"
-        },
-        {
-          "title": "Lockheed Martin (LMT) Sends JOINS Space Welding Robot To The ISS For Trials",
-          "url": "https://finance.yahoo.com/technology/articles/lockheed-martin-lmt-sends-joins-200757199.html",
+          "title": "Lockheed Martin (LMT) Stock Could Be 26% Undervalued Despite Space Welding News",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-lmt-stock-could-071438543.html",
           "source": "Simply Wall St.",
-          "time": "2026-12-01T20:07:57Z"
+          "time": "2026-12-03T07:14:38Z"
         },
         {
-          "title": "A $1,500 Monthly Dividend Paycheck Could Take $300,000 or $600,000",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/1-500-monthly-dividend-paycheck-184707235.html",
-          "source": "24/7 Wall St.",
-          "time": "2026-12-01T18:47:07Z"
-        },
-        {
-          "title": "SpaceX Grows Sales 161%, While Lockheed Martin Pays a ~2.3% Dividend – Here’s How to Choose",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-grows-sales-161-while-174534610.html",
-          "source": "24/7 Wall St.",
-          "time": "2026-12-01T17:45:34Z"
-        },
-        {
-          "title": "Is GE Aerospace Stock Priced Right Versus Its Rivals?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ge-aerospace-stock-priced-versus-172644279.html",
+          "title": "Is GE Aerospace Priced Right Against Its Peers?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ge-aerospace-priced-against-peers-145034756.html",
           "source": "Trefis",
-          "time": "2026-12-01T17:26:44Z"
+          "time": "2026-12-02T14:50:34Z"
+        },
+        {
+          "title": "Can the MH-60R Contract Strengthen Lockheed Martin's Growth?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/mh-60r-contract-strengthen-lockheed-143000556.html",
+          "source": "Zacks",
+          "time": "2026-12-02T14:30:00Z"
+        },
+        {
+          "title": "5 Dividend Growth Stocks to Buy Ahead of Friday's US Job Data Release",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/5-dividend-growth-stocks-buy-123000397.html",
+          "source": "Zacks",
+          "time": "2026-12-02T12:30:00Z"
+        },
+        {
+          "title": "How Is Lockheed Martin's Stock Performance Compared to Other Aerospace & Defense Stocks?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martins-stock-performance-compared-112645701.html",
+          "source": "Barchart",
+          "time": "2026-12-02T11:26:45Z"
         }
       ],
       "top_companies": [
         {
           "ticker": "GE",
           "name": "GE Aerospace",
-          "market_cap": 348249948160,
-          "pe": 37.908886,
+          "market_cap": 349438279680,
+          "pe": 38.64686,
           "revenue_growth": 15.9,
-          "price": 337.01,
-          "change_pct": 1.60084
+          "price": 338.16,
+          "change_pct": 0.341234
         },
         {
           "ticker": "RTX",
           "name": "RTX Corporation",
-          "market_cap": 270171488256,
-          "pe": 32.188107,
+          "market_cap": 274961989632,
+          "pe": 32.342854,
           "revenue_growth": 11.1,
-          "price": 200.21,
-          "change_pct": 0.597931
+          "price": 203.76,
+          "change_pct": 1.77313
         },
         {
           "ticker": "LMT",
           "name": "Lockheed Martin Corporation",
-          "market_cap": 138429530112,
-          "pe": 21.688383,
+          "market_cap": 140138971136,
+          "pe": 21.54297,
           "revenue_growth": 11.3,
-          "price": 599.25,
-          "change_pct": -1.2849
+          "price": 606.65,
+          "change_pct": 1.23488
         },
         {
           "ticker": "BA",
           "name": "Boeing Company (The)",
-          "market_cap": 137545531392,
-          "pe": 17.657173,
+          "market_cap": 137014583296,
+          "pe": 17.843138,
           "revenue_growth": 3.9,
-          "price": 173.57,
-          "change_pct": 1.49106
+          "price": 172.9,
+          "change_pct": -0.386019
         },
         {
           "ticker": "GD",
           "name": "General Dynamics Corporation",
-          "market_cap": 99509878784,
-          "pe": 21.48483,
+          "market_cap": 100382703616,
+          "pe": 21.67328,
           "revenue_growth": 12.9,
-          "price": 368.25,
-          "change_pct": 1.42393
+          "price": 371.48,
+          "change_pct": 0.877125
         },
         {
           "ticker": "HWM",
           "name": "Howmet Aerospace Inc.",
-          "market_cap": 89545187328,
-          "pe": 44.15294,
+          "market_cap": 90638753792,
+          "pe": 44.692158,
           "revenue_growth": 29.4,
-          "price": 225.18,
-          "change_pct": 1.75787
+          "price": 227.93,
+          "change_pct": 1.22125
         },
         {
           "ticker": "NOC",
           "name": "Northrop Grumman Corporation",
-          "market_cap": 78838693888,
-          "pe": 17.51736,
+          "market_cap": 80353099776,
+          "pe": 17.853851,
           "revenue_growth": 6.7,
-          "price": 554.95,
-          "change_pct": -0.651643
+          "price": 565.61,
+          "change_pct": 1.92089
         },
         {
           "ticker": "TDG",
           "name": "Transdigm Group Incorporated",
-          "market_cap": 65185722368,
-          "pe": 32.922523,
+          "market_cap": 65686859776,
+          "pe": 33.35958,
           "revenue_growth": 22.6,
-          "price": 1194.1,
-          "change_pct": 0.805355
+          "price": 1203.28,
+          "change_pct": 0.768784
         },
         {
           "ticker": "LHX",
           "name": "L3Harris Technologies, Inc.",
-          "market_cap": 49886904320,
-          "pe": 24.89963,
+          "market_cap": 49615044608,
+          "pe": 24.810055,
           "revenue_growth": 7.1,
-          "price": 267.92,
-          "change_pct": 0.190722
+          "price": 266.46,
+          "change_pct": -0.544947
         },
         {
           "ticker": "RKLB",
           "name": "Rocket Lab Corporation",
-          "market_cap": 39160250368,
+          "market_cap": 39409250304,
           "pe": null,
           "revenue_growth": 72.7,
-          "price": 58.19,
-          "change_pct": 7.22314
+          "price": 58.56,
+          "change_pct": 0.635853
         }
       ]
     },
@@ -894,140 +894,140 @@
       "etf_name": "First Trust Cloud Computing ETF",
       "bellwether": "AMZN",
       "metrics": {
-        "pe_ratio": 25.7,
+        "pe_ratio": 25.8,
         "revenue_growth": 12.1,
         "profit_margin": 16.9,
         "total_assets": 3310213888
       },
       "returns": {
-        "1m": -2.7,
-        "3m": -5.6,
-        "6m": -1.8,
-        "1y": 14.6
+        "1m": -3.4,
+        "3m": -8.1,
+        "6m": 2.0,
+        "1y": 15.0
       },
-      "hot_score": -5.6,
+      "hot_score": -8.1,
       "news": [
         {
-          "title": "Amazon AWS CEO on AI chips: 'We can't keep them on the shelf'",
-          "url": "https://finance.yahoo.com/technology/article/amazon-aws-ceo-on-ai-chips-we-cant-keep-them-on-the-shelf-214632582.html",
-          "source": "Yahoo Finance",
-          "time": "2026-12-01T21:46:32Z"
-        },
-        {
-          "title": "Is Jensen Huang Nvidia's biggest risk?",
-          "url": "https://finance.yahoo.com/video/is-jensen-huang-nvidias-biggest-risk-214435983.html",
+          "title": "Jensen Huang returns to offense ahead of his Senate testimony",
+          "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html",
           "source": "Yahoo Finance Video",
-          "time": "2026-12-01T21:44:35Z"
+          "time": "2026-12-02T22:16:27Z"
         },
         {
-          "title": "Amazon's AI chip rival to Nvidia is coming in 2027: AWS CEO Matt Garman",
-          "url": "https://finance.yahoo.com/technology/article/amazons-ai-chip-rival-to-nvidia-is-coming-in-2027-aws-ceo-matt-garman-191533454.html",
-          "source": "Yahoo Finance",
-          "time": "2026-12-01T19:15:33Z"
-        },
-        {
-          "title": "Amazon stock pares losses during AWS keynote as it unveils new AI model and chip",
-          "url": "https://finance.yahoo.com/technology/article/amazon-stock-pares-losses-during-aws-keynote-as-it-unveils-new-ai-model-and-chip-184856030.html",
-          "source": "Yahoo Finance",
-          "time": "2026-12-01T18:48:56Z"
-        },
-        {
-          "title": "Cyber Monday was the biggest online shopping day of all time. Here's why.",
-          "url": "https://finance.yahoo.com/video/cyber-monday-was-the-biggest-online-shopping-day-of-all-time-heres-why-184823822.html",
+          "title": "Do enterprises need to have the latest AI models?",
+          "url": "https://finance.yahoo.com/video/enterprises-latest-ai-models-215000461.html",
           "source": "Yahoo Finance Video",
-          "time": "2026-12-01T18:48:23Z"
+          "time": "2026-12-02T21:50:00Z"
+        },
+        {
+          "title": "Berkshire could drop 99% and still beat the S&P: Buffett's lesson",
+          "url": "https://finance.yahoo.com/video/berkshire-could-drop-99-and-still-beat-the-sp-buffetts-lesson-192922885.html",
+          "source": "Yahoo Finance Video",
+          "time": "2026-12-02T19:29:22Z"
+        },
+        {
+          "title": "Why Is Wall Street Suddenly Watching Fermi (FRMI)?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-wall-street-suddenly-watching-083555727.html",
+          "source": "Insider Monkey",
+          "time": "2026-12-03T08:35:55Z"
+        },
+        {
+          "title": "Tech Majors Commit To New Encryption Standard After Govt Push — Musk Calls It ‘Very Important’, Cloudflare CEO Says ‘Do Not Ignore’",
+          "url": "https://finance.yahoo.com/technology/ai/articles/tech-majors-commit-encryption-standard-083216516.html",
+          "source": "Stocktwits",
+          "time": "2026-12-03T08:32:16Z"
         }
       ],
       "top_companies": [
         {
           "ticker": "GOOGL",
           "name": "Alphabet Inc.",
-          "market_cap": 3687892647936,
-          "pe": 15.558869,
+          "market_cap": 3585299185664,
+          "pe": 15.126037,
           "revenue_growth": 24.7,
-          "price": 299.975,
-          "change_pct": 1.63132
+          "price": 291.63,
+          "change_pct": -2.7819
         },
         {
           "ticker": "MSFT",
           "name": "Microsoft Corporation",
-          "market_cap": 3530858430464,
-          "pe": 24.815239,
+          "market_cap": 3538878726144,
+          "pe": 24.871609,
           "revenue_growth": 18.8,
-          "price": 475.46,
-          "change_pct": -2.40969
+          "price": 476.54,
+          "change_pct": 0.227152
         },
         {
           "ticker": "AMZN",
           "name": "Amazon.com, Inc.",
-          "market_cap": 2838232563712,
-          "pe": 21.21908,
+          "market_cap": 2838124298240,
+          "pe": 21.218271,
           "revenue_growth": 12.1,
-          "price": 262.48,
-          "change_pct": 1.44547
+          "price": 262.47,
+          "change_pct": -0.00381353
         },
         {
           "ticker": "ORCL",
           "name": "Oracle Corporation",
-          "market_cap": 340547272704,
-          "pe": 17.31062,
+          "market_cap": 334187134976,
+          "pe": 16.800941,
           "revenue_growth": 29.6,
-          "price": 109.23,
-          "change_pct": -1.09562
+          "price": 107.19,
+          "change_pct": -1.86762
         },
         {
           "ticker": "ANET",
           "name": "Arista Networks, Inc.",
-          "market_cap": 247260479488,
-          "pe": 49.29723,
+          "market_cap": 251265466368,
+          "pe": 50.09572,
           "revenue_growth": 58.5,
-          "price": 195.71,
-          "change_pct": 7.45621
+          "price": 198.88,
+          "change_pct": 1.61974
         },
         {
           "ticker": "P",
           "name": "Everpure, Inc.",
-          "market_cap": 37151506432,
-          "pe": 116.135414,
+          "market_cap": 37194829824,
+          "pe": 124.02223,
           "revenue_growth": 51.4,
-          "price": 111.49,
-          "change_pct": 5.03061
+          "price": 111.62,
+          "change_pct": 0.116607
         },
         {
           "ticker": "CRWV",
           "name": "CoreWeave, Inc.",
-          "market_cap": 28379092992,
+          "market_cap": 28979709952,
           "pe": null,
           "revenue_growth": 168.2,
-          "price": 51.03,
-          "change_pct": 6.401167
+          "price": 52.11,
+          "change_pct": 2.11641
         },
         {
           "ticker": "NTNX",
           "name": "Nutanix, Inc.",
-          "market_cap": 12821144576,
-          "pe": 9.092843,
+          "market_cap": 12787227648,
+          "pe": 9.073501,
           "revenue_growth": 15.2,
-          "price": 47.01,
-          "change_pct": 0.405807
+          "price": 46.91,
+          "change_pct": -0.212717
         },
         {
           "ticker": "DOCN",
           "name": "DigitalOcean Holdings, Inc.",
-          "market_cap": 9877513216,
-          "pe": 279.03333,
+          "market_cap": 9785476096,
+          "pe": 276.43332,
           "revenue_growth": 39.9,
-          "price": 83.71,
-          "change_pct": 8.81321
+          "price": 82.93,
+          "change_pct": -0.931787
         },
         {
           "ticker": "LUMN",
           "name": "Lumen Technologies, Inc.",
-          "market_cap": 4247895808,
+          "market_cap": 4227275008,
           "pe": null,
           "revenue_growth": -12.1,
-          "price": 4.12,
-          "change_pct": 3.0
+          "price": 4.1,
+          "change_pct": -0.485436
         }
       ]
     },
@@ -1041,145 +1041,292 @@
       "etf_name": "Global X Artificial Intelligenc",
       "bellwether": "MSFT",
       "metrics": {
-        "pe_ratio": 22.6,
+        "pe_ratio": 22.5,
         "revenue_growth": 18.8,
         "profit_margin": 41.2,
         "total_assets": 9734066176
       },
       "returns": {
-        "1m": -2.8,
-        "3m": -8.9,
-        "6m": -18.1,
-        "1y": 14.0
+        "1m": -3.8,
+        "3m": -10.9,
+        "6m": -17.2,
+        "1y": 12.8
       },
-      "hot_score": -8.9,
+      "hot_score": -10.9,
       "news": [
         {
-          "title": "Microsoft CEO Satya Nadella honors Warren Buffett",
-          "url": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-honors-warren-buffett-004356832.html",
+          "title": "Jensen Huang returns to offense ahead of his Senate testimony",
+          "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html",
+          "source": "Yahoo Finance Video",
+          "time": "2026-12-02T22:16:27Z"
+        },
+        {
+          "title": "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal",
+          "url": "https://finance.yahoo.com/markets/article/snowflake-stock-soars-on-solid-q3-revenue-expanded-microsoft-deal-220011428.html",
           "source": "Yahoo Finance",
-          "time": "2026-12-02T00:43:56Z"
+          "time": "2026-12-02T22:00:11Z"
         },
         {
-          "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
-          "url": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html",
-          "source": "Yahoo Finance Video",
-          "time": "2026-12-01T22:22:50Z"
+          "title": "Tech Majors Commit To New Encryption Standard After Govt Push — Musk Calls It ‘Very Important’, Cloudflare CEO Says ‘Do Not Ignore’",
+          "url": "https://finance.yahoo.com/technology/ai/articles/tech-majors-commit-encryption-standard-083216516.html",
+          "source": "Stocktwits",
+          "time": "2026-12-03T08:32:16Z"
         },
         {
-          "title": "Is Jensen Huang Nvidia's biggest risk?",
-          "url": "https://finance.yahoo.com/video/is-jensen-huang-nvidias-biggest-risk-214435983.html",
-          "source": "Yahoo Finance Video",
-          "time": "2026-12-01T21:44:35Z"
+          "title": "Beyond Nvidia: Where the AI Boom Goes Next",
+          "url": "https://finance.yahoo.com/video/beyond-nvidia-where-ai-boom-071113427.html",
+          "source": "Bloomberg",
+          "time": "2026-12-03T07:11:13Z"
         },
         {
-          "title": "Jensen Huang faces Congress. Should you still bet on Nvidia?",
-          "url": "https://finance.yahoo.com/video/jensen-huang-faces-congress-should-you-still-bet-on-nvidia-170611407.html",
-          "source": "Yahoo Finance Video",
-          "time": "2026-12-01T17:06:11Z"
-        },
-        {
-          "title": "Buffett Pledged to Donate Nearly All of His Fortune",
-          "url": "",
-          "source": "The Wall Street Journal",
-          "time": "2026-12-02T02:54:40Z"
+          "title": "BB Stock Eyes Best Year Since 2003: Traders See A BlackBerry Payday In Trump’s Push To Guard US Secrets",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bb-stock-eyes-best-since-065423306.html",
+          "source": "Stocktwits",
+          "time": "2026-12-03T06:54:23Z"
         }
       ],
       "top_companies": [
         {
           "ticker": "005930.KS",
           "name": "SamsungElec",
-          "market_cap": 1275686622855168,
+          "market_cap": 1308897323253760,
           "pe": null,
           "revenue_growth": 126.9,
-          "price": 195900.0,
-          "change_pct": 1.3982393
+          "price": 201000.0,
+          "change_pct": 2.8132992
         },
         {
           "ticker": "000660.KS",
           "name": "SK hynix",
-          "market_cap": 921661528342528,
+          "market_cap": 942816725303296,
           "pe": null,
           "revenue_growth": 327.9,
-          "price": 1306000.0,
-          "change_pct": 3.7331216
+          "price": 1337000.0,
+          "change_pct": 3.5631294
         },
         {
           "ticker": "GOOGL",
           "name": "Alphabet Inc.",
-          "market_cap": 3687892647936,
-          "pe": 15.558869,
+          "market_cap": 3585299185664,
+          "pe": 15.126037,
           "revenue_growth": 24.7,
-          "price": 299.975,
-          "change_pct": 1.63132
+          "price": 291.63,
+          "change_pct": -2.7819
         },
         {
           "ticker": "AMZN",
           "name": "Amazon.com, Inc.",
-          "market_cap": 2838232563712,
-          "pe": 21.21908,
+          "market_cap": 2838124298240,
+          "pe": 21.218271,
           "revenue_growth": 12.1,
-          "price": 262.48,
-          "change_pct": 1.44547
+          "price": 262.47,
+          "change_pct": -0.00381353
         },
         {
           "ticker": "TSM",
           "name": "Taiwan Semiconductor Manufactur",
-          "market_cap": 1962146529280,
-          "pe": 23.674595,
+          "market_cap": 1922158690304,
+          "pe": 24.018793,
           "revenue_growth": 50.9,
-          "price": 378.32,
-          "change_pct": 3.54436
+          "price": 370.61,
+          "change_pct": -2.03796
         },
         {
           "ticker": "AVGO",
           "name": "Broadcom Inc.",
-          "market_cap": 1631913115648,
-          "pe": 43.66028,
+          "market_cap": 1624752652288,
+          "pe": 43.468708,
           "revenue_growth": 85.5,
-          "price": 341.86,
-          "change_pct": 5.41474
+          "price": 340.36,
+          "change_pct": -0.438776
         },
         {
           "ticker": "MU",
           "name": "Micron Technology, Inc.",
-          "market_cap": 830295244800,
-          "pe": 9.288725,
+          "market_cap": 816596582400,
+          "pe": 9.67994,
           "revenue_growth": 379.3,
-          "price": 731.58,
-          "change_pct": 5.95545
+          "price": 719.51,
+          "change_pct": -1.64985
         },
         {
           "ticker": "AMD",
           "name": "Advanced Micro Devices, Inc.",
-          "market_cap": 767453954048,
-          "pe": 99.0812,
+          "market_cap": 757606252544,
+          "pe": 97.80983,
           "revenue_growth": 44.7,
-          "price": 463.7,
-          "change_pct": 8.39684
+          "price": 457.75,
+          "change_pct": -1.28316
         },
         {
           "ticker": "CSCO",
           "name": "Cisco Systems, Inc.",
-          "market_cap": 400868114432,
-          "pe": 26.071795,
+          "market_cap": 399921938432,
+          "pe": 26.010256,
           "revenue_growth": 24.4,
-          "price": 101.68,
-          "change_pct": 3.6176534
+          "price": 101.44,
+          "change_pct": -0.236033
         },
         {
           "ticker": "INTC",
           "name": "Intel Corporation",
-          "market_cap": 332400099328,
+          "market_cap": 321557495808,
           "pe": null,
           "revenue_growth": 20.9,
-          "price": 62.54,
-          "change_pct": 5.64189
+          "price": 60.5,
+          "change_pct": -3.26191
         }
       ]
     },
     {
       "rank": 9,
+      "slug": "clean-energy",
+      "name": "綠色能源",
+      "name_en": "Clean Energy",
+      "description": "淨零碳排政策加速全球再生能源建置，太陽能與儲能需求暢旺",
+      "etf": "ICLN",
+      "etf_name": "iShares Global Clean Energy ETF",
+      "bellwether": "ENPH",
+      "metrics": {
+        "pe_ratio": 19.3,
+        "revenue_growth": -28.5,
+        "profit_margin": 7.5,
+        "total_assets": 1944458752
+      },
+      "returns": {
+        "1m": -4.7,
+        "3m": -12.9,
+        "6m": -33.3,
+        "1y": -6.8
+      },
+      "hot_score": -12.9,
+      "news": [
+        {
+          "title": "Can Vistra's Enphase Deal Strengthen Its Texas Home Battery Business?",
+          "url": "https://finance.yahoo.com/energy/articles/vistras-enphase-deal-strengthen-texas-140200577.html",
+          "source": "Zacks",
+          "time": "2026-12-02T14:02:00Z"
+        },
+        {
+          "title": "How Investors May Respond To Enphase Energy (ENPH) Workforce Cuts",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-enphase-energy-031108836.html",
+          "source": "Simply Wall St.",
+          "time": "2026-12-02T03:11:08Z"
+        },
+        {
+          "title": "Enphase Energy Turns to AI and Automation After Announcing 320 Job Cuts",
+          "url": "https://finance.yahoo.com/energy/articles/enphase-energy-turns-ai-automation-210359968.html",
+          "source": "Barchart",
+          "time": "2026-11-30T21:03:59Z"
+        },
+        {
+          "title": "Enphase Energy (ENPH) Down 16.5% Since Last Earnings Report: Can It Rebound?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/enphase-energy-enph-down-16-153010474.html",
+          "source": "Zacks",
+          "time": "2026-11-26T15:30:10Z"
+        },
+        {
+          "title": "Is Trending Stock Enphase Energy, Inc. (ENPH) a Buy Now?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/trending-stock-enphase-energy-inc-130004830.html",
+          "source": "Zacks",
+          "time": "2026-11-24T13:00:04Z"
+        }
+      ],
+      "top_companies": [
+        {
+          "ticker": "600900.SS",
+          "name": "CHINA YANGTZE POWER CO",
+          "market_cap": 758514778112,
+          "pe": 23.134327,
+          "revenue_growth": -13.5,
+          "price": 31.0,
+          "change_pct": 0.19392198
+        },
+        {
+          "ticker": "SUZLON.BO",
+          "name": "SUZLON ENERGY LTD.",
+          "market_cap": 483762438144,
+          "pe": 21.457317,
+          "revenue_growth": 26.0,
+          "price": 35.19,
+          "change_pct": -2.2500038
+        },
+        {
+          "ticker": "VWS.CO",
+          "name": "Vestas Wind Systems A/S",
+          "market_cap": 176276258816,
+          "pe": 20.94253,
+          "revenue_growth": 6.3,
+          "price": 182.2,
+          "change_pct": -0.054857984
+        },
+        {
+          "ticker": "BE",
+          "name": "Bloom Energy Corporation",
+          "market_cap": 66756325376,
+          "pe": 128.28976,
+          "revenue_growth": 138.1,
+          "price": 225.79,
+          "change_pct": -0.62935
+        },
+        {
+          "ticker": "EQTL3.SA",
+          "name": "EQUATORIAL  ON      NM",
+          "market_cap": 47299649536,
+          "pe": 61.721313,
+          "revenue_growth": -1.2,
+          "price": 37.65,
+          "change_pct": -0.999204
+        },
+        {
+          "ticker": "EDP.LS",
+          "name": "EDP, SA",
+          "market_cap": 21463320576,
+          "pe": 15.270588,
+          "revenue_growth": 15.7,
+          "price": 5.192,
+          "change_pct": 0.19297089
+        },
+        {
+          "ticker": "FSLR",
+          "name": "First Solar, Inc.",
+          "market_cap": 16317789184,
+          "pe": 8.780798,
+          "revenue_growth": -22.8,
+          "price": 151.82,
+          "change_pct": -2.46691
+        },
+        {
+          "ticker": "NXT",
+          "name": "Nextpower Inc.",
+          "market_cap": 11765694464,
+          "pe": 19.435768,
+          "revenue_growth": 22.5,
+          "price": 77.16,
+          "change_pct": -1.9817
+        },
+        {
+          "ticker": "ENPH",
+          "name": "Enphase Energy, Inc.",
+          "market_cap": 2966486272,
+          "pe": 33.462685,
+          "revenue_growth": -28.5,
+          "price": 22.42,
+          "change_pct": -0.840339
+        },
+        {
+          "ticker": "PLUG",
+          "name": "Plug Power, Inc.",
+          "market_cap": 1699629312,
+          "pe": null,
+          "revenue_growth": 13.3,
+          "price": 1.215,
+          "change_pct": 5.65218
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "slug": "robotics-automation",
       "name": "機器人與自動化",
       "name_en": "Robotics & Automation",
@@ -1188,18 +1335,18 @@
       "etf_name": "Global X Robotics & Artificial ",
       "bellwether": "ROK",
       "metrics": {
-        "pe_ratio": 34.0,
+        "pe_ratio": 33.9,
         "revenue_growth": 0.7,
         "profit_margin": 15.7,
         "total_assets": 3035232256
       },
       "returns": {
-        "1m": -3.1,
-        "3m": -11.2,
-        "6m": -23.0,
-        "1y": -10.6
+        "1m": -3.6,
+        "3m": -13.0,
+        "6m": -22.6,
+        "1y": -11.8
       },
-      "hot_score": -11.2,
+      "hot_score": -13.0,
       "news": [
         {
           "title": "Rockwell Automation: 3 Key Takeaways for Long-Term Investors",
@@ -1236,56 +1383,56 @@
         {
           "ticker": "6861.T",
           "name": "KEYENCE CORP",
-          "market_cap": 18903317086208,
-          "pe": 34.577484,
+          "market_cap": 19401891905536,
+          "pe": 35.57096,
           "revenue_growth": 36.8,
-          "price": 15545.0,
-          "change_pct": 2.50577
+          "price": 15955.0,
+          "change_pct": 2.7366388
         },
         {
           "ticker": "6954.T",
           "name": "FANUC CORPORATION",
-          "market_cap": 5193388261376,
-          "pe": 26.291145,
+          "market_cap": 5331200507904,
+          "pe": 26.988808,
           "revenue_growth": 14.9,
-          "price": 5615.0,
-          "change_pct": 1.555435
+          "price": 5764.0,
+          "change_pct": 3.0758226
         },
         {
           "ticker": "6273.T",
           "name": "SMC CORP",
-          "market_cap": 3889712332800,
-          "pe": 18.078835,
+          "market_cap": 3967631228928,
+          "pe": 18.566162,
           "revenue_growth": 41.3,
-          "price": 62400.0,
-          "change_pct": 2.5303977
+          "price": 63650.0,
+          "change_pct": 2.6281846
         },
         {
           "ticker": "NVDA",
           "name": "NVIDIA Corporation",
-          "market_cap": 3783110426624,
-          "pe": 16.388075,
+          "market_cap": 3663582724096,
+          "pe": 16.296455,
           "revenue_growth": 103.2,
-          "price": 156.67,
-          "change_pct": 2.70075
+          "price": 151.72,
+          "change_pct": -3.00473
         },
         {
           "ticker": "GOOGL",
           "name": "Alphabet Inc.",
-          "market_cap": 3687892647936,
-          "pe": 15.558869,
+          "market_cap": 3585299185664,
+          "pe": 15.126037,
           "revenue_growth": 24.7,
-          "price": 299.975,
-          "change_pct": 1.63132
+          "price": 291.63,
+          "change_pct": -2.7819
         },
         {
           "ticker": "6383.T",
           "name": "DAIFUKU CO LTD",
-          "market_cap": 1708834291712,
-          "pe": 21.178154,
+          "market_cap": 1762805284864,
+          "pe": 21.261503,
           "revenue_growth": 24.3,
-          "price": 4591.0,
-          "change_pct": 1.8189884
+          "price": 4736.0,
+          "change_pct": 3.9964867
         },
         {
           "ticker": "300124.SZ",
@@ -1294,181 +1441,34 @@
           "pe": 28.752632,
           "revenue_growth": 19.1,
           "price": 54.63,
-          "change_pct": -1.3898925
+          "change_pct": 0.45972782
         },
         {
           "ticker": "ISRG",
           "name": "Intuitive Surgical, Inc.",
-          "market_cap": 144373628928,
-          "pe": 50.361546,
+          "market_cap": 145760206848,
+          "pe": 51.848335,
           "revenue_growth": 21.7,
-          "price": 416.49,
-          "change_pct": -2.8776
+          "price": 420.49,
+          "change_pct": 0.960407
         },
         {
           "ticker": "ABBN.SW",
           "name": "ABB LTD N",
-          "market_cap": 124863971328,
-          "pe": 31.463636,
+          "market_cap": 128868564992,
+          "pe": 32.47273,
           "revenue_growth": 14.3,
-          "price": 69.22,
-          "change_pct": 2.3964536
+          "price": 71.44,
+          "change_pct": 1.5927229
         },
         {
           "ticker": "9660.HK",
           "name": "HORIZONROBOT-W",
-          "market_cap": 47858565120,
+          "market_cap": 48414134272,
           "pe": null,
           "revenue_growth": 32.9,
-          "price": 3.015,
-          "change_pct": -4.4373965
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "slug": "clean-energy",
-      "name": "綠色能源",
-      "name_en": "Clean Energy",
-      "description": "淨零碳排政策加速全球再生能源建置，太陽能與儲能需求暢旺",
-      "etf": "ICLN",
-      "etf_name": "iShares Global Clean Energy ETF",
-      "bellwether": "ENPH",
-      "metrics": {
-        "pe_ratio": 19.3,
-        "revenue_growth": -28.5,
-        "profit_margin": 7.5,
-        "total_assets": 1944458752
-      },
-      "returns": {
-        "1m": -2.2,
-        "3m": -11.4,
-        "6m": -35.0,
-        "1y": -7.0
-      },
-      "hot_score": -11.4,
-      "news": [
-        {
-          "title": "How Investors May Respond To Enphase Energy (ENPH) Workforce Cuts",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-enphase-energy-031108836.html",
-          "source": "Simply Wall St.",
-          "time": "2026-12-02T03:11:08Z"
-        },
-        {
-          "title": "Enphase Energy Turns to AI and Automation After Announcing 320 Job Cuts",
-          "url": "https://finance.yahoo.com/energy/articles/enphase-energy-turns-ai-automation-210359968.html",
-          "source": "Barchart",
-          "time": "2026-11-30T21:03:59Z"
-        },
-        {
-          "title": "Enphase Energy (ENPH) Down 16.5% Since Last Earnings Report: Can It Rebound?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/enphase-energy-enph-down-16-153010474.html",
-          "source": "Zacks",
-          "time": "2026-11-26T15:30:10Z"
-        },
-        {
-          "title": "Is Trending Stock Enphase Energy, Inc. (ENPH) a Buy Now?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/trending-stock-enphase-energy-inc-130004830.html",
-          "source": "Zacks",
-          "time": "2026-11-24T13:00:04Z"
-        },
-        {
-          "title": "Enphase Energy (ENPH) Stock Trades Near Fair Value On Cash Flow",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/enphase-energy-enph-stock-trades-021136849.html",
-          "source": "Simply Wall St.",
-          "time": "2026-11-24T02:11:36Z"
-        }
-      ],
-      "top_companies": [
-        {
-          "ticker": "600900.SS",
-          "name": "CHINA YANGTZE POWER CO",
-          "market_cap": 756801994752,
-          "pe": 23.255638,
-          "revenue_growth": -13.5,
-          "price": 30.93,
-          "change_pct": -1.0556619
-        },
-        {
-          "ticker": "SUZLON.BO",
-          "name": "SUZLON ENERGY LTD.",
-          "market_cap": 497352835072,
-          "pe": 22.060976,
-          "revenue_growth": 26.0,
-          "price": 36.18,
-          "change_pct": -1.0934979
-        },
-        {
-          "ticker": "VWS.CO",
-          "name": "Vestas Wind Systems A/S",
-          "market_cap": 171051843584,
-          "pe": 20.32184,
-          "revenue_growth": 6.3,
-          "price": 176.8,
-          "change_pct": 8.333338
-        },
-        {
-          "ticker": "BE",
-          "name": "Bloom Energy Corporation",
-          "market_cap": 67179118592,
-          "pe": 129.10228,
-          "revenue_growth": 138.1,
-          "price": 227.22,
-          "change_pct": 18.0854
-        },
-        {
-          "ticker": "EQTL3.SA",
-          "name": "EQUATORIAL  ON      NM",
-          "market_cap": 47777038336,
-          "pe": 62.344257,
-          "revenue_growth": -1.2,
-          "price": 38.03,
-          "change_pct": -2.1106815
-        },
-        {
-          "ticker": "EDP.LS",
-          "name": "EDP, SA",
-          "market_cap": 21157410816,
-          "pe": 15.052941,
-          "revenue_growth": 15.7,
-          "price": 5.118,
-          "change_pct": 1.3866912
-        },
-        {
-          "ticker": "FSLR",
-          "name": "First Solar, Inc.",
-          "market_cap": 16730516480,
-          "pe": 8.557449,
-          "revenue_growth": -22.8,
-          "price": 155.66,
-          "change_pct": 5.197
-        },
-        {
-          "ticker": "NXT",
-          "name": "Nextpower Inc.",
-          "market_cap": 12003569664,
-          "pe": 19.828716,
-          "revenue_growth": 22.5,
-          "price": 78.72,
-          "change_pct": 7.48226
-        },
-        {
-          "ticker": "ENPH",
-          "name": "Enphase Energy, Inc.",
-          "market_cap": 2991625984,
-          "pe": 32.768116,
-          "revenue_growth": -28.5,
-          "price": 22.61,
-          "change_pct": 3.28918
-        },
-        {
-          "ticker": "PLUG",
-          "name": "Plug Power, Inc.",
-          "market_cap": 1608702592,
-          "pe": null,
-          "revenue_growth": 13.3,
-          "price": 1.15,
-          "change_pct": 5.50458
+          "price": 3.05,
+          "change_pct": -0.16366985
         }
       ]
     }
