@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T14:12:07.713933+00:00",
+  "updated_at": "2026-12-27T14:36:16.927015+00:00",
   "total_tracked": 14,
   "industries": [
     {
@@ -12,7 +12,7 @@
       "etf_name": "Amplify Cybersecurity ETF",
       "bellwether": "CRWD",
       "metrics": {
-        "pe_ratio": 36.9,
+        "pe_ratio": 38.7,
         "revenue_growth": 28.3,
         "profit_margin": 1.7,
         "total_assets": 3789342208
@@ -25,6 +25,12 @@
       },
       "hot_score": 29.3,
       "news": [
+        {
+          "title": "Zscaler Stock Trades $5 Below CrowdStrike’s Offer. Free Money or a Trap?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/zscaler-stock-trades-5-below-140744359.html",
+          "source": "24/7 Wall St.",
+          "time": "2026-12-26T14:07:44Z"
+        },
         {
           "title": "“Compete Each Other Into the Stone Age”: Josh Brown’s Warning for Cybersecurity Stocks",
           "url": "https://finance.yahoo.com/markets/stocks/articles/compete-other-stone-age-josh-135224687.html",
@@ -48,12 +54,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-cyber-names-okta-going-160757591.html",
           "source": "TIKR",
           "time": "2026-12-25T16:07:57Z"
-        },
-        {
-          "title": "Satya Nadella: Cyber Defense Will Be “a Permanent Tax on the World.” Who Collects: Microsoft or Palo Alto?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/satya-nadella-cyber-defense-permanent-160710366.html",
-          "source": "TIKR",
-          "time": "2026-12-25T16:07:10Z"
         }
       ],
       "top_companies": [
@@ -64,7 +64,7 @@
           "pe": 42.790546,
           "revenue_growth": 96.7,
           "price": 398.38,
-          "change_pct": -0.317775
+          "change_pct": -0.3177753
         },
         {
           "ticker": "CSCO",
@@ -73,7 +73,7 @@
           "pe": 35.43351,
           "revenue_growth": 24.4,
           "price": 133.23,
-          "change_pct": 1.63247
+          "change_pct": 1.6324658
         },
         {
           "ticker": "PANW",
@@ -82,7 +82,7 @@
           "pe": 878.8597,
           "revenue_growth": 39.2,
           "price": 500.95,
-          "change_pct": 0.875958
+          "change_pct": 0.87595767
         },
         {
           "ticker": "CRWD",
@@ -91,7 +91,7 @@
           "pe": 2163.6667,
           "revenue_growth": 28.3,
           "price": 259.64,
-          "change_pct": 0.999731
+          "change_pct": 0.9997305
         },
         {
           "ticker": "FTNT",
@@ -100,7 +100,7 @@
           "pe": 66.05882,
           "revenue_growth": 20.5,
           "price": 202.14,
-          "change_pct": 1.36904
+          "change_pct": 1.3690364
         },
         {
           "ticker": "NET",
@@ -124,10 +124,10 @@
           "ticker": "FFIV",
           "name": "F5, Inc.",
           "market_cap": 25626933248,
-          "pe": 34.891476,
+          "pe": 35.0,
           "revenue_growth": 13.3,
           "price": 450.1,
-          "change_pct": 0.45978
+          "change_pct": 0.45977986
         },
         {
           "ticker": "ATEN",
@@ -145,7 +145,7 @@
           "pe": null,
           "revenue_growth": 20.2,
           "price": 20.34,
-          "change_pct": -1.45348
+          "change_pct": -1.4534847
         }
       ]
     },
@@ -159,7 +159,7 @@
       "etf_name": "VanEck Video Gaming and eSports",
       "bellwether": "MSFT",
       "metrics": {
-        "pe_ratio": 18.7,
+        "pe_ratio": 17.6,
         "revenue_growth": 18.8,
         "profit_margin": 41.2,
         "total_assets": 258744800
@@ -173,34 +173,34 @@
       "hot_score": 10.8,
       "news": [
         {
-          "title": "Apple and Warren Buffett's Berkshire Hathaway were the AI trade's best hedges in 2026: Chart of the Day",
-          "url": "https://finance.yahoo.com/markets/article/apple-and-warren-buffetts-berkshire-hathaway-were-the-ai-trades-best-hedges-in-2026-chart-of-the-day-140000019.html",
-          "source": "Yahoo Finance",
-          "time": "2026-12-26T14:00:00Z"
-        },
-        {
-          "title": "Nvidia Is Down 24% and the Rest of the S&P 500 Is Finally Winning",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-down-24-rest-p-131828712.html",
+          "title": "He Leases His Permian Ranch for Wastewater Wells at 68 and Collects $200,000 a Year as Data Centers Eye the Water. The Payday Turns 85% of His Social Security Check Taxable",
+          "url": "https://finance.yahoo.com/real-estate/articles/leases-permian-ranch-wastewater-wells-133208198.html",
           "source": "24/7 Wall St.",
-          "time": "2026-12-26T13:18:28Z"
+          "time": "2026-12-27T13:32:08Z"
         },
         {
-          "title": "Hyperscaler Profits Are “Flowing Into the Microns and the Sandisks,” per Josh Brown. Their Capex Plans Are the Real Guidance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/hyperscaler-profits-flowing-microns-sandisks-122110662.html",
-          "source": "TIKR",
-          "time": "2026-12-26T12:21:10Z"
-        },
-        {
-          "title": "Big Tech’s Buybacks Have Collapsed This Year. That Cash Is “Flowing Into the Microns,” per Josh Brown",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/big-tech-buybacks-collapsed-cash-122019223.html",
-          "source": "TIKR",
-          "time": "2026-12-26T12:20:19Z"
-        },
-        {
-          "title": "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/vanguards-tech-etf-leaves-4-015102981.html",
+          "title": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/meet-unstoppable-vanguard-etf-56-223502783.html",
           "source": "Motley Fool",
-          "time": "2026-12-26T01:51:02Z"
+          "time": "2026-12-26T22:35:02Z"
+        },
+        {
+          "title": "He Swears He’ll Never Give an AI Company a Dime. His $900,000 401(k) Just Bought One Without Asking Him, and the Wrong Way Out Comes With a $120,600 Tax Bill",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/swears-ll-never-ai-company-190341685.html",
+          "source": "24/7 Wall St.",
+          "time": "2026-12-26T19:03:41Z"
+        },
+        {
+          "title": "SCHD Doesn’t Own Apple or Nvidia. Fidelity’s High Dividend ETF Owns Both, Yields About 3% and Has Averaged Nearly 13% a Year Since 2016",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/schd-doesn-t-own-apple-173315905.html",
+          "source": "24/7 Wall St.",
+          "time": "2026-12-26T17:33:15Z"
+        },
+        {
+          "title": "Paychex (PAYX) Brings WISE Workforce Intelligence Into More Everyday AI Tools",
+          "url": "https://finance.yahoo.com/technology/ai/articles/paychex-payx-brings-wise-workforce-170855207.html",
+          "source": "Simply Wall St.",
+          "time": "2026-12-26T17:08:55Z"
         }
       ],
       "top_companies": [
@@ -217,7 +217,7 @@
           "ticker": "0700.HK",
           "name": "TENCENT",
           "market_cap": 3232654163968,
-          "pe": 12.676554,
+          "pe": 12.636395,
           "revenue_growth": 7.5,
           "price": 359.0,
           "change_pct": -0.4437066
@@ -247,7 +247,7 @@
           "pe": 15.501377,
           "revenue_growth": -1.8,
           "price": 112.54,
-          "change_pct": 1.66215
+          "change_pct": 1.6621536
         },
         {
           "ticker": "RBLX",
@@ -283,7 +283,7 @@
           "pe": null,
           "revenue_growth": -15.6,
           "price": 211.25,
-          "change_pct": -0.0236645
+          "change_pct": -0.023664482
         },
         {
           "ticker": "U",
@@ -320,6 +320,12 @@
       "hot_score": 8.2,
       "news": [
         {
+          "title": "Better Dividend Stock for Retirees: PepsiCo vs. Qualcomm",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/better-dividend-stock-retirees-pepsico-101054675.html",
+          "source": "TIKR",
+          "time": "2026-12-27T10:10:54Z"
+        },
+        {
           "title": "Jim Cramer on Micron’s China Slide: “It Shouldn’t Be Down.” Its Shrinking China Share Says He’s Right",
           "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-micron-china-slide-054737338.html",
           "source": "TIKR",
@@ -342,12 +348,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-qualcomm-stock-ai-170839801.html",
           "source": "Simply Wall St.",
           "time": "2026-12-24T17:08:39Z"
-        },
-        {
-          "title": "Should Qualcomm Stock Holders Sell Over A Halved Number?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-stock-holders-sell-over-143030623.html",
-          "source": "Trefis",
-          "time": "2026-12-24T14:30:30Z"
         }
       ],
       "top_companies": [
@@ -358,7 +358,7 @@
           "pe": 38.49332,
           "revenue_growth": 11.7,
           "price": 345.67,
-          "change_pct": 0.946185
+          "change_pct": 0.9461849
         },
         {
           "ticker": "NVDA",
@@ -367,7 +367,7 @@
           "pe": 15.234157,
           "revenue_growth": 103.2,
           "price": 141.83,
-          "change_pct": 0.724383
+          "change_pct": 0.7243834
         },
         {
           "ticker": "AVGO",
@@ -376,7 +376,7 @@
           "pe": 42.790546,
           "revenue_growth": 96.7,
           "price": 398.38,
-          "change_pct": -0.317775
+          "change_pct": -0.3177753
         },
         {
           "ticker": "AMD",
@@ -385,7 +385,7 @@
           "pe": 102.79915,
           "revenue_growth": 44.7,
           "price": 481.1,
-          "change_pct": -1.3371
+          "change_pct": -1.3371046
         },
         {
           "ticker": "CSCO",
@@ -394,7 +394,7 @@
           "pe": 35.43351,
           "revenue_growth": 24.4,
           "price": 133.23,
-          "change_pct": 1.63247
+          "change_pct": 1.6324658
         },
         {
           "ticker": "ORCL",
@@ -412,13 +412,13 @@
           "pe": null,
           "revenue_growth": 20.9,
           "price": 57.07,
-          "change_pct": -1.60345
+          "change_pct": -1.6034487
         },
         {
           "ticker": "ANET",
           "name": "Arista Networks, Inc.",
           "market_cap": 296318369792,
-          "pe": 62.879353,
+          "pe": 61.078125,
           "revenue_growth": 58.5,
           "price": 234.54,
           "change_pct": 1.16896
@@ -430,7 +430,7 @@
           "pe": 12.981103,
           "revenue_growth": -8.4,
           "price": 164.86,
-          "change_pct": 0.408063
+          "change_pct": 0.4080627
         },
         {
           "ticker": "ADI",
@@ -439,7 +439,7 @@
           "pe": 35.192947,
           "revenue_growth": 42.2,
           "price": 359.32,
-          "change_pct": -0.91004
+          "change_pct": -0.9100402
         }
       ]
     },
@@ -467,6 +467,18 @@
       "hot_score": 6.6,
       "news": [
         {
+          "title": "Musk: “Truth Is the First Casualty in War.” A Bill to Pause SpaceX’s Federal Funds Is the Bigger Risk",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/musk-truth-first-casualty-war-130739963.html",
+          "source": "TIKR",
+          "time": "2026-12-27T13:07:39Z"
+        },
+        {
+          "title": "Forget the Charts: These 3 Drone Stocks Are Quietly Growing by Double Digits",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/forget-charts-3-drone-stocks-134000740.html",
+          "source": "MarketBeat",
+          "time": "2026-12-26T13:40:00Z"
+        },
+        {
           "title": "Would You Pay 9X Sales for a Defense Stock? Because This Private Equity Firm Just Did.",
           "url": "https://finance.yahoo.com/markets/stocks/articles/pay-9x-sales-defense-stock-122701448.html",
           "source": "Motley Fool",
@@ -483,18 +495,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martins-latest-f-35-210700488.html",
           "source": "TheStreet",
           "time": "2026-12-24T21:07:00Z"
-        },
-        {
-          "title": "Top Stock Reports for NextEra Energy, Union Pacific & Lockheed Martin",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/top-stock-reports-nextera-energy-183100154.html",
-          "source": "Zacks",
-          "time": "2026-12-24T18:31:00Z"
-        },
-        {
-          "title": "Own Rocket Lab? It Doesn't Trade Like Lockheed",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/own-rocket-lab-doesnt-trade-170506909.html",
-          "source": "Trefis",
-          "time": "2026-12-24T17:05:06Z"
         }
       ],
       "top_companies": [
@@ -547,7 +547,7 @@
           "ticker": "HWM",
           "name": "Howmet Aerospace Inc.",
           "market_cap": 99351494656,
-          "pe": 48.988235,
+          "pe": 48.70175,
           "revenue_growth": 29.4,
           "price": 249.84,
           "change_pct": 0.900608
@@ -556,7 +556,7 @@
           "ticker": "NOC",
           "name": "Northrop Grumman Corporation",
           "market_cap": 82715631616,
-          "pe": 17.92059,
+          "pe": 18.378788,
           "revenue_growth": 6.7,
           "price": 582.24,
           "change_pct": 0.627366
@@ -586,7 +586,7 @@
           "pe": null,
           "revenue_growth": 72.7,
           "price": 56.44,
-          "change_pct": -1.66391
+          "change_pct": -1.6639111
         }
       ]
     },
@@ -614,10 +614,22 @@
       "hot_score": 1.4,
       "news": [
         {
+          "title": "Looking back 2026: Business",
+          "url": "https://finance.yahoo.com/healthcare/articles/looking-back-2026-business-045900511.html",
+          "source": "The Lebanon Reporter, Ind.",
+          "time": "2026-12-26T04:59:00Z"
+        },
+        {
           "title": "Not Eli Lilly. Not Novo Nordisk. This Could Be the Biggest Winner of the Next Wave of Obesity Drugs",
           "url": "https://finance.yahoo.com/healthcare/articles/not-eli-lilly-not-novo-230501230.html",
           "source": "Motley Fool",
           "time": "2026-12-25T23:05:01Z"
+        },
+        {
+          "title": "What Eli Lilly (LLY) Bulls Got Right",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-lly-bulls-got-210746027.html",
+          "source": "Simply Wall St.",
+          "time": "2026-12-25T21:07:46Z"
         },
         {
           "title": "This 1 Stock Hasn’t Had a Down Year Since 2008",
@@ -630,18 +642,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-over-next-021021479.html",
           "source": "Insider Monkey",
           "time": "2026-12-25T02:10:21Z"
-        },
-        {
-          "title": "What HIMS Stock Needs to Rebound in 2027",
-          "url": "https://finance.yahoo.com/healthcare/articles/hims-stock-needs-rebound-2027-221918015.html",
-          "source": "TipRanks",
-          "time": "2026-12-24T22:19:18Z"
-        },
-        {
-          "title": "Eli Lilly (LLY) Surpasses Market Returns: Some Facts Worth Knowing",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-lly-surpasses-market-214506871.html",
-          "source": "Zacks",
-          "time": "2026-12-24T21:45:06Z"
         }
       ],
       "top_companies": [
@@ -652,7 +652,7 @@
           "pe": null,
           "revenue_growth": null,
           "price": 184.72,
-          "change_pct": 0.780189
+          "change_pct": 0.78018874
         },
         {
           "ticker": "SMMT",
@@ -661,7 +661,7 @@
           "pe": null,
           "revenue_growth": null,
           "price": 22.61,
-          "change_pct": -0.527932
+          "change_pct": -0.5279319
         },
         {
           "ticker": "ALKS",
@@ -670,7 +670,7 @@
           "pe": null,
           "revenue_growth": 21.8,
           "price": 66.95,
-          "change_pct": 0.995619
+          "change_pct": 0.9956193
         },
         {
           "ticker": "MDGL",
@@ -679,7 +679,7 @@
           "pe": null,
           "revenue_growth": 50.1,
           "price": 456.09,
-          "change_pct": -0.0657373
+          "change_pct": -0.06573726
         },
         {
           "ticker": "TGTX",
@@ -688,7 +688,7 @@
           "pe": 98.37314,
           "revenue_growth": 60.7,
           "price": 65.91,
-          "change_pct": -0.181728
+          "change_pct": -0.18172818
         },
         {
           "ticker": "TWST",
@@ -697,7 +697,7 @@
           "pe": null,
           "revenue_growth": 27.9,
           "price": 122.13,
-          "change_pct": -2.22561
+          "change_pct": -2.2256074
         },
         {
           "ticker": "ARWR",
@@ -706,7 +706,7 @@
           "pe": null,
           "revenue_growth": -85.3,
           "price": 44.27,
-          "change_pct": 0.636505
+          "change_pct": 0.6365055
         },
         {
           "ticker": "TVTX",
@@ -715,7 +715,7 @@
           "pe": null,
           "revenue_growth": 36.2,
           "price": 58.71,
-          "change_pct": -1.19488
+          "change_pct": -1.1948824
         },
         {
           "ticker": "BEAM",
@@ -724,7 +724,7 @@
           "pe": null,
           "revenue_growth": -96.8,
           "price": 26.08,
-          "change_pct": -0.571863
+          "change_pct": -0.5718628
         },
         {
           "ticker": "APLS",
@@ -747,7 +747,7 @@
       "etf_name": "First Trust Cloud Computing ETF",
       "bellwether": "AMZN",
       "metrics": {
-        "pe_ratio": 27.9,
+        "pe_ratio": 26.2,
         "revenue_growth": 12.1,
         "profit_margin": 16.9,
         "total_assets": 3177317632
@@ -761,34 +761,34 @@
       "hot_score": -0.8,
       "news": [
         {
-          "title": "Apple and Warren Buffett's Berkshire Hathaway were the AI trade's best hedges in 2026: Chart of the Day",
-          "url": "https://finance.yahoo.com/markets/article/apple-and-warren-buffetts-berkshire-hathaway-were-the-ai-trades-best-hedges-in-2026-chart-of-the-day-140000019.html",
-          "source": "Yahoo Finance",
-          "time": "2026-12-26T14:00:00Z"
-        },
-        {
-          "title": "Hyperscaler Profits Are “Flowing Into the Microns and the Sandisks,” per Josh Brown. Their Capex Plans Are the Real Guidance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/hyperscaler-profits-flowing-microns-sandisks-122110662.html",
+          "title": "Amazon Is “One of the Most Underappreciated Robotics Plays.” Goldman’s Cost Math Says Retail Margins Have Room to Run",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-one-most-underappreciated-robotics-122907035.html",
           "source": "TIKR",
-          "time": "2026-12-26T12:21:10Z"
+          "time": "2026-12-27T12:29:07Z"
         },
         {
-          "title": "Big Tech’s Buybacks Have Collapsed This Year. That Cash Is “Flowing Into the Microns,” per Josh Brown",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/big-tech-buybacks-collapsed-cash-122019223.html",
+          "title": "Barclays Sees Anthropic’s Growth Slowing. That’s Bad News for Broadcom, Which Backstops Its Racks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/barclays-sees-anthropic-growth-slowing-122019610.html",
           "source": "TIKR",
-          "time": "2026-12-26T12:20:19Z"
+          "time": "2026-12-27T12:20:19Z"
         },
         {
-          "title": "Got $1,000? 2 Magnificent AI Stocks to Buy Before 2027.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/got-1-000-2-magnificent-122002780.html",
+          "title": "Barclays Sees Anthropic’s Quarterly Growth Slowing to About 14%: “We See 4Q as the Trough.” Time to Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/barclays-sees-anthropic-quarterly-growth-111204869.html",
+          "source": "TIKR",
+          "time": "2026-12-27T11:12:04Z"
+        },
+        {
+          "title": "‘What makes companies money tends to stick’: Top economist Nick Bloom says hybrid work survived the return-to-office wave because it pays",
+          "url": "https://finance.yahoo.com/small-business/articles/makes-companies-money-tends-stick-093000028.html",
+          "source": "Fortune",
+          "time": "2026-12-27T09:30:00Z"
+        },
+        {
+          "title": "UiPath vs. SentinelOne: Here's What Revenue Trends Over the Last Eight Quarters Reveal for Investors",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/uipath-vs-sentinelone-heres-revenue-083036100.html",
           "source": "Motley Fool",
-          "time": "2026-12-26T12:20:02Z"
-        },
-        {
-          "title": "Opinion: Top Five Hyperscalers Spend “Over $1 Trillion” Next Year, per Jim Lebenthal. That Floor Should Steady Nvidia Holders",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-top-five-hyperscalers-spend-104022963.html",
-          "source": "TIKR",
-          "time": "2026-12-26T10:40:22Z"
+          "time": "2026-12-27T08:30:36Z"
         }
       ],
       "top_companies": [
@@ -796,10 +796,10 @@
           "ticker": "GOOGL",
           "name": "Alphabet Inc.",
           "market_cap": 3601035427840,
-          "pe": 15.295562,
+          "pe": 15.311553,
           "revenue_growth": 24.7,
           "price": 292.91,
-          "change_pct": 1.20586
+          "change_pct": 1.2058566
         },
         {
           "ticker": "MSFT",
@@ -808,7 +808,7 @@
           "pe": 24.354385,
           "revenue_growth": 18.8,
           "price": 466.63,
-          "change_pct": 1.39502
+          "change_pct": 1.3950183
         },
         {
           "ticker": "AMZN",
@@ -817,7 +817,7 @@
           "pe": 22.16734,
           "revenue_growth": 12.1,
           "price": 274.21,
-          "change_pct": 0.355
+          "change_pct": 0.35499972
         },
         {
           "ticker": "ORCL",
@@ -832,7 +832,7 @@
           "ticker": "ANET",
           "name": "Arista Networks, Inc.",
           "market_cap": 296318369792,
-          "pe": 62.879353,
+          "pe": 61.078125,
           "revenue_growth": 58.5,
           "price": 234.54,
           "change_pct": 1.16896
@@ -841,7 +841,7 @@
           "ticker": "P",
           "name": "Everpure, Inc.",
           "market_cap": 47077007360,
-          "pe": 163.59302,
+          "pe": 154.6044,
           "revenue_growth": 51.4,
           "price": 140.69,
           "change_pct": 1.07766
@@ -853,16 +853,16 @@
           "pe": null,
           "revenue_growth": 168.2,
           "price": 57.05,
-          "change_pct": 2.35019
+          "change_pct": 2.3501928
         },
         {
           "ticker": "NTNX",
           "name": "Nutanix, Inc.",
           "market_cap": 13705858048,
-          "pe": 9.725338,
+          "pe": 9.225688,
           "revenue_growth": 15.2,
           "price": 50.28,
-          "change_pct": -0.317208
+          "change_pct": -0.31720826
         },
         {
           "ticker": "DOCN",
@@ -880,7 +880,7 @@
           "pe": null,
           "revenue_growth": -12.1,
           "price": 5.225,
-          "change_pct": -2.51866
+          "change_pct": -2.518661
         }
       ]
     },
@@ -894,7 +894,7 @@
       "etf_name": "Roundhill Metaverse ETF",
       "bellwether": "META",
       "metrics": {
-        "pe_ratio": 19.0,
+        "pe_ratio": 19.9,
         "revenue_growth": 26.1,
         "profit_margin": 31.1,
         "total_assets": 214161872
@@ -908,34 +908,34 @@
       "hot_score": -1.3,
       "news": [
         {
-          "title": "Apple and Warren Buffett's Berkshire Hathaway were the AI trade's best hedges in 2026: Chart of the Day",
-          "url": "https://finance.yahoo.com/markets/article/apple-and-warren-buffetts-berkshire-hathaway-were-the-ai-trades-best-hedges-in-2026-chart-of-the-day-140000019.html",
-          "source": "Yahoo Finance",
-          "time": "2026-12-26T14:00:00Z"
+          "title": "Apple Will Be “Eventually Swallowed by the Digital Singularity,” per Naval Ravikant. Can Its Premium Survive?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/apple-eventually-swallowed-digital-singularity-130218670.html",
+          "source": "TIKR",
+          "time": "2026-12-27T13:02:18Z"
         },
         {
-          "title": "Big Tech’s Buybacks Have Collapsed This Year. That Cash Is “Flowing Into the Microns,” per Josh Brown",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/big-tech-buybacks-collapsed-cash-122019223.html",
+          "title": "Barclays Sees Anthropic’s Quarterly Growth Slowing to About 14%: “We See 4Q as the Trough.” Time to Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/barclays-sees-anthropic-quarterly-growth-111204869.html",
           "source": "TIKR",
-          "time": "2026-12-26T12:20:19Z"
+          "time": "2026-12-27T11:12:04Z"
         },
         {
-          "title": "Opinion: Top Five Hyperscalers Spend “Over $1 Trillion” Next Year, per Jim Lebenthal. That Floor Should Steady Nvidia Holders",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-top-five-hyperscalers-spend-104022963.html",
+          "title": "Meta’s Muse Hits 9.2 Million Daily Users, More Than Triple October’s, Citi Says. That’s Great News for Meta’s Ad Machine",
+          "url": "https://finance.yahoo.com/media-advertising/articles/meta-muse-hits-9-2-111034840.html",
           "source": "TIKR",
-          "time": "2026-12-26T10:40:22Z"
+          "time": "2026-12-27T11:10:34Z"
         },
         {
-          "title": "Anthropic “Has Never Made a Profit (With Some Asterisks Around Q2)” and Is Worth More Than Meta. Buy Meta?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-never-made-profit-asterisks-091650951.html",
-          "source": "TIKR",
-          "time": "2026-12-26T09:16:50Z"
+          "title": "AI bots want to get into your bank account – will you let them?",
+          "url": "https://finance.yahoo.com/news/ai-bots-want-bank-account-100000964.html",
+          "source": "The Telegraph",
+          "time": "2026-12-27T10:00:00Z"
         },
         {
-          "title": "AppLovin’s 80%-Plus Margins on 55% Growth Mean “$7 Billion of Aggregate Profit Annually and Growing.” Time to Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-80-plus-margins-55-053941923.html",
-          "source": "TIKR",
-          "time": "2026-12-26T05:39:41Z"
+          "title": "Mark Cuban Rejected an 18-Year-Old Jake Paul Who Vowed to Frame the Email and Mocked the ‘Shark Tank’ Star’s Own App as ‘Trying to Be Snapchat’",
+          "url": "https://finance.yahoo.com/small-business/articles/mark-cuban-rejected-18-old-043007634.html",
+          "source": "Benzinga",
+          "time": "2026-12-27T04:30:07Z"
         }
       ],
       "top_companies": [
@@ -946,16 +946,16 @@
           "pe": 38.49332,
           "revenue_growth": 11.7,
           "price": 345.67,
-          "change_pct": 0.946185
+          "change_pct": 0.9461849
         },
         {
           "ticker": "GOOGL",
           "name": "Alphabet Inc.",
           "market_cap": 3601035427840,
-          "pe": 15.295562,
+          "pe": 15.311553,
           "revenue_growth": 24.7,
           "price": 292.91,
-          "change_pct": 1.20586
+          "change_pct": 1.2058566
         },
         {
           "ticker": "MSFT",
@@ -964,7 +964,7 @@
           "pe": 24.354385,
           "revenue_growth": 18.8,
           "price": 466.63,
-          "change_pct": 1.39502
+          "change_pct": 1.3950183
         },
         {
           "ticker": "NVDA",
@@ -973,7 +973,7 @@
           "pe": 15.234157,
           "revenue_growth": 103.2,
           "price": 141.83,
-          "change_pct": 0.724383
+          "change_pct": 0.7243834
         },
         {
           "ticker": "META",
@@ -982,7 +982,7 @@
           "pe": 25.14125,
           "revenue_growth": 26.1,
           "price": 736.89,
-          "change_pct": 0.913429
+          "change_pct": 0.91342944
         },
         {
           "ticker": "QCOM",
@@ -991,7 +991,7 @@
           "pe": 12.981103,
           "revenue_growth": -8.4,
           "price": 164.86,
-          "change_pct": 0.408063
+          "change_pct": 0.4080627
         },
         {
           "ticker": "RBLX",
@@ -1041,7 +1041,7 @@
       "etf_name": "Global X Artificial Intelligenc",
       "bellwether": "MSFT",
       "metrics": {
-        "pe_ratio": 23.5,
+        "pe_ratio": 21.0,
         "revenue_growth": 18.8,
         "profit_margin": 41.2,
         "total_assets": 9145401344
@@ -1055,34 +1055,34 @@
       "hot_score": -9.3,
       "news": [
         {
-          "title": "Apple and Warren Buffett's Berkshire Hathaway were the AI trade's best hedges in 2026: Chart of the Day",
-          "url": "https://finance.yahoo.com/markets/article/apple-and-warren-buffetts-berkshire-hathaway-were-the-ai-trades-best-hedges-in-2026-chart-of-the-day-140000019.html",
-          "source": "Yahoo Finance",
-          "time": "2026-12-26T14:00:00Z"
-        },
-        {
-          "title": "Nvidia Is Down 24% and the Rest of the S&P 500 Is Finally Winning",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-down-24-rest-p-131828712.html",
+          "title": "He Leases His Permian Ranch for Wastewater Wells at 68 and Collects $200,000 a Year as Data Centers Eye the Water. The Payday Turns 85% of His Social Security Check Taxable",
+          "url": "https://finance.yahoo.com/real-estate/articles/leases-permian-ranch-wastewater-wells-133208198.html",
           "source": "24/7 Wall St.",
-          "time": "2026-12-26T13:18:28Z"
+          "time": "2026-12-27T13:32:08Z"
         },
         {
-          "title": "Hyperscaler Profits Are “Flowing Into the Microns and the Sandisks,” per Josh Brown. Their Capex Plans Are the Real Guidance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/hyperscaler-profits-flowing-microns-sandisks-122110662.html",
-          "source": "TIKR",
-          "time": "2026-12-26T12:21:10Z"
-        },
-        {
-          "title": "Big Tech’s Buybacks Have Collapsed This Year. That Cash Is “Flowing Into the Microns,” per Josh Brown",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/big-tech-buybacks-collapsed-cash-122019223.html",
-          "source": "TIKR",
-          "time": "2026-12-26T12:20:19Z"
-        },
-        {
-          "title": "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/vanguards-tech-etf-leaves-4-015102981.html",
+          "title": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/meet-unstoppable-vanguard-etf-56-223502783.html",
           "source": "Motley Fool",
-          "time": "2026-12-26T01:51:02Z"
+          "time": "2026-12-26T22:35:02Z"
+        },
+        {
+          "title": "He Swears He’ll Never Give an AI Company a Dime. His $900,000 401(k) Just Bought One Without Asking Him, and the Wrong Way Out Comes With a $120,600 Tax Bill",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/swears-ll-never-ai-company-190341685.html",
+          "source": "24/7 Wall St.",
+          "time": "2026-12-26T19:03:41Z"
+        },
+        {
+          "title": "SCHD Doesn’t Own Apple or Nvidia. Fidelity’s High Dividend ETF Owns Both, Yields About 3% and Has Averaged Nearly 13% a Year Since 2016",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/schd-doesn-t-own-apple-173315905.html",
+          "source": "24/7 Wall St.",
+          "time": "2026-12-26T17:33:15Z"
+        },
+        {
+          "title": "Paychex (PAYX) Brings WISE Workforce Intelligence Into More Everyday AI Tools",
+          "url": "https://finance.yahoo.com/technology/ai/articles/paychex-payx-brings-wise-workforce-170855207.html",
+          "source": "Simply Wall St.",
+          "time": "2026-12-26T17:08:55Z"
         }
       ],
       "top_companies": [
@@ -1108,10 +1108,10 @@
           "ticker": "GOOGL",
           "name": "Alphabet Inc.",
           "market_cap": 3601035427840,
-          "pe": 15.295562,
+          "pe": 15.311553,
           "revenue_growth": 24.7,
           "price": 292.91,
-          "change_pct": 1.20586
+          "change_pct": 1.2058566
         },
         {
           "ticker": "AMZN",
@@ -1120,7 +1120,7 @@
           "pe": 22.16734,
           "revenue_growth": 12.1,
           "price": 274.21,
-          "change_pct": 0.355
+          "change_pct": 0.35499972
         },
         {
           "ticker": "AVGO",
@@ -1129,7 +1129,7 @@
           "pe": 42.790546,
           "revenue_growth": 96.7,
           "price": 398.38,
-          "change_pct": -0.317775
+          "change_pct": -0.3177753
         },
         {
           "ticker": "TSM",
@@ -1147,7 +1147,7 @@
           "pe": 6.8572073,
           "revenue_growth": 366.3,
           "price": 760.19,
-          "change_pct": -1.40592
+          "change_pct": -1.405915
         },
         {
           "ticker": "AMD",
@@ -1156,7 +1156,7 @@
           "pe": 102.79915,
           "revenue_growth": 44.7,
           "price": 481.1,
-          "change_pct": -1.3371
+          "change_pct": -1.3371046
         },
         {
           "ticker": "CSCO",
@@ -1165,7 +1165,7 @@
           "pe": 35.43351,
           "revenue_growth": 24.4,
           "price": 133.23,
-          "change_pct": 1.63247
+          "change_pct": 1.6324658
         },
         {
           "ticker": "INTC",
@@ -1174,7 +1174,7 @@
           "pe": null,
           "revenue_growth": 20.9,
           "price": 57.07,
-          "change_pct": -1.60345
+          "change_pct": -1.6034487
         }
       ]
     },
@@ -1188,7 +1188,7 @@
       "etf_name": "Global X Robotics & Artificial ",
       "bellwether": "ROK",
       "metrics": {
-        "pe_ratio": 34.7,
+        "pe_ratio": 28.6,
         "revenue_growth": 0.7,
         "profit_margin": 15.7,
         "total_assets": 2793177600
@@ -1264,10 +1264,10 @@
           "ticker": "GOOGL",
           "name": "Alphabet Inc.",
           "market_cap": 3601035427840,
-          "pe": 15.295562,
+          "pe": 15.311553,
           "revenue_growth": 24.7,
           "price": 292.91,
-          "change_pct": 1.20586
+          "change_pct": 1.2058566
         },
         {
           "ticker": "NVDA",
@@ -1276,7 +1276,7 @@
           "pe": 15.234157,
           "revenue_growth": 103.2,
           "price": 141.83,
-          "change_pct": 0.724383
+          "change_pct": 0.7243834
         },
         {
           "ticker": "6383.T",
@@ -1303,7 +1303,7 @@
           "pe": 52.99637,
           "revenue_growth": 21.7,
           "price": 438.28,
-          "change_pct": 0.522936
+          "change_pct": 0.5229355
         },
         {
           "ticker": "ABBN.SW",
@@ -1335,7 +1335,7 @@
       "etf_name": "Global X FinTech ETF",
       "bellwether": "SQ",
       "metrics": {
-        "pe_ratio": 15.9,
+        "pe_ratio": 17.8,
         "revenue_growth": null,
         "profit_margin": null,
         "total_assets": 135116032
@@ -1387,7 +1387,7 @@
           "pe": 16.187252,
           "revenue_growth": 12.1,
           "price": 284.41,
-          "change_pct": 1.93907
+          "change_pct": 1.9390695
         },
         {
           "ticker": "HOOD",
@@ -1396,7 +1396,7 @@
           "pe": 35.31797,
           "revenue_growth": 11.8,
           "price": 76.64,
-          "change_pct": 1.16156
+          "change_pct": 1.1615592
         },
         {
           "ticker": "PYPL",
@@ -1405,7 +1405,7 @@
           "pe": 10.910305,
           "revenue_growth": 2.0,
           "price": 57.17,
-          "change_pct": 1.32932
+          "change_pct": 1.3293159
         },
         {
           "ticker": "XYZ",
@@ -1423,7 +1423,7 @@
           "pe": null,
           "revenue_growth": null,
           "price": 50.65,
-          "change_pct": 0.138394
+          "change_pct": 0.13839401
         },
         {
           "ticker": "COIN",
@@ -1432,7 +1432,7 @@
           "pe": null,
           "revenue_growth": -34.2,
           "price": 101.72,
-          "change_pct": 3.55288
+          "change_pct": 3.5528839
         },
         {
           "ticker": "ADYEN.AS",
@@ -1459,7 +1459,7 @@
           "pe": 24.290909,
           "revenue_growth": 43.9,
           "price": 13.36,
-          "change_pct": 0.413374
+          "change_pct": 0.41337353
         },
         {
           "ticker": "FIS",
